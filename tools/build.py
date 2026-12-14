@@ -2,6 +2,7 @@
 """Regenerate the static site in public/ from recipes.json (+ config.json). Standard library only;
 QR codes on the pages need the 'segno' package (see README) and a base_url in config.json."""
 import html, json, os, re, shutil, sys
+import urllib.parse
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PUB = os.path.join(ROOT, "public")
 try:
@@ -41,6 +42,27 @@ def qr_svg(url):
             '<path d="%s" fill="#000"/></svg>' % (size, size, size, size, "".join(d)))
 
 E = html.escape
+ADD_TO = "covekoala98+recipes@mail.grokbot.com"
+ADD_SUBJECT = "New recipe: "
+ADD_BODY = (
+    "Recipe name: \n"
+    "Your name: \n"
+    "Servings this makes: \n\n"
+    "Ingredients (one per line with amounts):\n\n\n"
+    "Steps:\n\n\n"
+    "Notes:\n\n"
+    "No time to type it? Staff can attach a photo of a recipe card instead.\n"
+)
+ADD_NOTE = "Email a recipe (or a photo of one) and it\u2019ll show up here with a printable card."
+
+def add_recipe_href():
+    # quote with safe="" so + in the address becomes %2B and never turns into a space
+    return "mailto:%s?subject=%s&body=%s" % (
+        urllib.parse.quote(ADD_TO, safe="@"),
+        urllib.parse.quote(ADD_SUBJECT, safe=""),
+        urllib.parse.quote(ADD_BODY, safe=""),
+    )
+
 def head(title, depth):
     p = "../" * depth
     return ('<!doctype html><html lang="en"><head><meta charset="utf-8">'
@@ -73,13 +95,15 @@ def recipe_page(r, cfg):
           '<p class="only-print" id="print-servings"></p></div>' % r["baseServings"]
         + '<h2 id="ing-head">Ingredients</h2><ul class="ing" id="ingredients"></ul>'
         + "<h2>Method</h2><ol class=\"steps\">%s</ol>" % steps + notes + qrblock + src
+        + '<p class="add-small no-print"><a href="%s">+ Add a recipe</a></p>' % E(add_recipe_href())
         + '</main><script>window.RECIPE=%s;</script><script src="../app.js"></script></body></html>' % data)
 
 def index_page(recipes):
     items = "".join('<li><a href="r/%s.html"><b>%s</b>%s &middot; makes %s%s</a></li>' % (
         r["slug"], E(r["title"]), "", r["baseServings"], " &middot; <span class=\"badge\">Sample</span>" if r.get("sample") else "") for r in recipes)
     return (head("The Shakey Mutt recipe book", 0) + "<h1>Recipe book</h1><p class=\"meta\">Open a recipe, set the servings, and every amount scales.</p>"
-            '<ul class="book">%s</ul></main></body></html>' % items)
+            '<ul class="book">%s</ul>' % items
+            + '<div class="add-box"><a class="add-btn" href="%s">+ Add a recipe</a><p class="add-note">%s</p></div></main></body></html>' % (E(add_recipe_href()), E(ADD_NOTE)))
 
 def main():
     recipes, cfg = load()
