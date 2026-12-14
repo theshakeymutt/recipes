@@ -1,0 +1,63 @@
+#!/usr/bin/env python3
+"""Make a half-letter recipe card (PDF + PNG) with a QR code. Usage: make_card.py <recipe.json> <url> <out-basename>
+Needs reportlab + segno (and pdftoppm for the PNG)."""
+import io, json, subprocess, sys
+import segno
+from reportlab.lib.pagesizes import inch
+from reportlab.pdfgen import canvas
+from reportlab.lib.utils import ImageReader, simpleSplit
+
+recipe = json.load(open(sys.argv[1])); url = sys.argv[2]; out = sys.argv[3]
+FR = {0: "", 1: "1/8", 2: "1/4", 3: "3/8", 4: "1/2", 5: "5/8", 6: "3/4", 7: "7/8"}
+PL = {"cup": "cups", "lb": "lbs", "clove": "cloves"}
+def fmt(q):
+    w, r = divmod(round(q * 8), 8)
+    return (str(w) if w else "") + (" " if w and r else "") + FR[r]
+def line(i):
+    q, u = i["qty"], i.get("unit", "")
+    s = fmt(q) if q is not None else ""
+    if u: s += " " + (PL.get(u, u) if q > 1 else u)
+    if i.get("metric"): s += " (%g %s)" % (i["metric"]["qty"], i["metric"]["unit"])
+    return s, i["name"] + (" (%s)" % i["note"] if i.get("note") else "")
+
+W, H = 5.5 * inch, 8.5 * inch
+c = canvas.Canvas(out + ".pdf", pagesize=(W, H))
+m = 0.35 * inch; BR = (0.36, 0.2, 0.1); INK = (0.12, 0.12, 0.12)
+c.setFillColorRGB(*BR); c.rect(0, H - 0.5 * inch, W, 0.5 * inch, stroke=0, fill=1)
+c.setFillColorRGB(1, 1, 1); c.setFont("Helvetica-Bold", 11); c.drawString(m, H - 0.32 * inch, "THE SHAKEY MUTT  \u00b7  RECIPE CARD")
+if recipe.get("sample"):
+    c.setFont("Helvetica-Bold", 8); c.drawRightString(W - m, H - 0.32 * inch, "SAMPLE")
+y = H - 0.85 * inch; c.setFillColorRGB(*INK); fs = 17
+for l in simpleSplit(recipe["title"], "Helvetica-Bold", fs, W - 2 * m):
+    c.setFont("Helvetica-Bold", fs); c.drawString(m, y, l); y -= fs + 3
+c.setFont("Helvetica", 10); c.setFillColorRGB(0.35, 0.35, 0.35)
+c.drawString(m, y - 2, "Makes %s servings" % recipe["baseServings"] + ((" \u00b7 " + recipe["equipment"]) if recipe.get("equipment") else "")); y -= 18
+c.setStrokeColorRGB(*BR); c.setLineWidth(1.2); c.line(m, y, W - m, y); y -= 14
+c.setFillColorRGB(*BR); c.setFont("Helvetica-Bold", 10); c.drawString(m, y, "INGREDIENTS"); y -= 13
+c.setFillColorRGB(*INK)
+for i in recipe["ingredients"]:
+    a, n = line(i)
+    c.setFont("Helvetica-Bold", 8.6); c.drawString(m, y, a)
+    c.setFont("Helvetica", 8.6); c.drawString(m + 1.35 * inch, y, n); y -= 11.2
+y -= 6
+c.setFillColorRGB(*BR); c.setFont("Helvetica-Bold", 10); c.drawString(m, y, "METHOD"); y -= 12.5
+c.setFillColorRGB(*INK)
+for k, s in enumerate(recipe["steps"], 1):
+    c.setFont("Helvetica-Bold", 8); c.drawString(m, y, "%d." % k)
+    for l in simpleSplit(s["title"] + ": " + s["detail"], "Helvetica", 8, W - 2 * m - 14):
+        c.setFont("Helvetica", 8); c.drawString(m + 14, y, l); y -= 9.6
+    y -= 2.4
+if y < 2.2 * inch:
+    print("WARNING: card content runs into the QR area; shorten the steps for a printed card.", file=sys.stderr)
+buf = io.BytesIO(); segno.make(url, error="m").save(buf, kind="png", scale=12, border=2); buf.seek(0)
+qs = 1.5 * inch
+c.drawImage(ImageReader(buf), W - m - qs, 0.55 * inch, qs, qs)
+c.setFont("Helvetica-Bold", 9.5); c.setFillColorRGB(*INK); c.drawString(m, 1.35 * inch, "Scan to adjust servings")
+c.setFont("Helvetica", 7.5); c.setFillColorRGB(0.35, 0.35, 0.35)
+for k, l in enumerate(simpleSplit("Opens this recipe on your phone. Set the servings and every amount scales.", "Helvetica", 7.5, W - 2 * m - qs - 14)):
+    c.drawString(m, 1.2 * inch - k * 9, l)
+c.setFont("Helvetica", 6.5)
+if recipe.get("sourceLabel"): c.drawString(m, 0.3 * inch, "Source: " + recipe.get("sourceShort", recipe["sourceLabel"]))
+c.showPage(); c.save()
+subprocess.check_call(["pdftoppm", "-png", "-r", "300", "-singlefile", out + ".pdf", out])
+print("Wrote", out + ".pdf and", out + ".png")

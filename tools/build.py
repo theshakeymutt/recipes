@@ -1,0 +1,98 @@
+#!/usr/bin/env python3
+"""Regenerate the static site in public/ from recipes.json (+ config.json). Standard library only;
+QR codes on the pages need the 'segno' package (see README) and a base_url in config.json."""
+import html, json, os, re, shutil, sys
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PUB = os.path.join(ROOT, "public")
+try:
+    import segno
+except ImportError:
+    segno = None
+
+def slugify(t):
+    return re.sub(r"[^a-z0-9]+", "-", t.lower().replace("'", "")).strip("-")
+
+def load():
+    recipes = json.load(open(os.path.join(ROOT, "recipes.json")))
+    cfg = json.load(open(os.path.join(ROOT, "config.json")))
+    for r in recipes:
+        r.setdefault("slug", slugify(r["title"]))
+    return recipes, cfg
+
+def recipe_url(cfg, r):
+    base = cfg.get("base_url", "").rstrip("/")
+    return base + "/r/" + r["slug"] + ".html" if base else None
+
+def qr_svg(url):
+    if not (segno and url):
+        return ""
+    q = segno.make(url, error="m")
+    m = [list(r) for r in q.matrix]; n = len(m); b = 4; d = []
+    for y, row in enumerate(m):
+        x = 0
+        while x < n:
+            if row[x]:
+                s = x
+                while x < n and row[x]: x += 1
+                d.append("M%d %dh%dv1h-%dz" % (s + b, y + b, x - s, x - s))
+            else: x += 1
+    size = n + 2 * b
+    return ('<svg viewBox="0 0 %d %d" role="img" aria-label="QR code that opens this recipe"><rect width="%d" height="%d" fill="#fff"/>'
+            '<path d="%s" fill="#000"/></svg>' % (size, size, size, size, "".join(d)))
+
+E = html.escape
+def head(title, depth):
+    p = "../" * depth
+    return ('<!doctype html><html lang="en"><head><meta charset="utf-8">'
+            '<meta name="viewport" content="width=device-width,initial-scale=1">'
+            '<title>%s</title><link rel="stylesheet" href="%sstyle.css"></head><body>'
+            '<header class="brand"><a href="%sindex.html">The Shakey Mutt &middot; Recipe book</a></header><main>' % (E(title), p, p))
+
+def recipe_page(r, cfg):
+    url = recipe_url(cfg, r)
+    sample = '<p class="notice notice-screen"><b>Sample recipe.</b> This shows how a Shakey Mutt recipe page works. It is not a house recipe.</p>' if r.get("sample") else ""
+    steps = "".join("<li><b>%s</b>%s</li>" % (E(s["title"]), E(s["detail"])) for s in r["steps"])
+    notes = ""
+    if r.get("notes"):
+        notes = "<h2>Notes</h2><ul>%s</ul>" % "".join("<li>%s</li>" % E(n) for n in r["notes"])
+    qr = qr_svg(url)
+    qrblock = '<h2>Recipe card</h2><div class="qr">%s<p><b>Scan to adjust servings</b></p></div>' % qr if qr else ""
+    src = ""
+    if r.get("sourceUrl"):
+        src = '<p class="src">%s <a href="%s">%s</a></p>' % (E(r.get("credit", "Source:")), E(r["sourceUrl"]), E(r.get("sourceLabel", r["sourceUrl"])))
+    meta = "Makes %s" % r["baseServings"] + (" &middot; " + E(r["equipment"]) if r.get("equipment") else "")
+    data = json.dumps(r).replace("</", "<\\/")
+    return (head(r["title"], 1) + '<span class="badge">%s</span>' % ("Sample recipe" if r.get("sample") else "Recipe")
+        + "<h1>%s</h1><p class=\"meta\">%s</p>" % (E(r["title"]), meta) + sample
+        + '<div class="scaler"><div class="row"><button id="minus" aria-label="Fewer servings">&minus;</button>'
+          '<input id="servings" type="number" inputmode="decimal" min="1" step="any" value="%s" aria-label="Servings">'
+          '<button id="plus" aria-label="More servings">+</button></div>'
+          '<div class="sub">Servings &middot; <span id="factor"></span></div><div id="warn" hidden>Type a number above 0, up to 1000. Showing the original amounts until then.</div>'
+          '<div class="tools"><span id="units" class="seg"><button data-sys="US" aria-pressed="true">US</button><button data-sys="Metric" aria-pressed="false">Metric</button></span>'
+          '<button class="btn" id="reset">Reset</button><button class="btn" id="print">Print card</button></div>'
+          '<p class="only-print" id="print-servings"></p></div>' % r["baseServings"]
+        + '<h2 id="ing-head">Ingredients</h2><ul class="ing" id="ingredients"></ul>'
+        + "<h2>Method</h2><ol class=\"steps\">%s</ol>" % steps + notes + qrblock + src
+        + '</main><script>window.RECIPE=%s;</script><script src="../app.js"></script></body></html>' % data)
+
+def index_page(recipes):
+    items = "".join('<li><a href="r/%s.html"><b>%s</b>%s &middot; makes %s%s</a></li>' % (
+        r["slug"], E(r["title"]), "", r["baseServings"], " &middot; <span class=\"badge\">Sample</span>" if r.get("sample") else "") for r in recipes)
+    return (head("The Shakey Mutt recipe book", 0) + "<h1>Recipe book</h1><p class=\"meta\">Open a recipe, set the servings, and every amount scales.</p>"
+            '<ul class="book">%s</ul></main></body></html>' % items)
+
+def main():
+    recipes, cfg = load()
+    shutil.rmtree(os.path.join(PUB, "r"), ignore_errors=True)
+    os.makedirs(os.path.join(PUB, "r"), exist_ok=True)
+    for f in ("style.css", "app.js"):
+        shutil.copy(os.path.join(ROOT, "tools", f), os.path.join(PUB, f))
+    open(os.path.join(PUB, "index.html"), "w").write(index_page(recipes))
+    open(os.path.join(PUB, ".nojekyll"), "w").write("")
+    for r in recipes:
+        open(os.path.join(PUB, "r", r["slug"] + ".html"), "w").write(recipe_page(r, cfg))
+    print("Built %d recipe page(s) in %s" % (len(recipes), PUB))
+    if not cfg.get("base_url"):
+        print("NOTE: config.json base_url is empty, so pages have no QR code yet.")
+if __name__ == "__main__":
+    main()

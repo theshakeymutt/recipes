@@ -1,0 +1,124 @@
+[
+ {
+  "title": "Mom's Chicken Fettuccine Alfredo",
+  "sample": true,
+  "baseServings": 6,
+  "equipment": "large pot and deep pan",
+  "ingredients": [
+   {
+    "qty": 0.75,
+    "unit": "lb",
+    "name": "fettuccine pasta",
+    "metric": {
+     "qty": 340,
+     "unit": "g"
+    }
+   },
+   {
+    "qty": 2,
+    "unit": "lb",
+    "name": "chicken breast",
+    "metric": {
+     "qty": 900,
+     "unit": "g"
+    }
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "sea salt"
+   },
+   {
+    "qty": 0.25,
+    "unit": "tsp",
+    "name": "black pepper"
+   },
+   {
+    "qty": 3,
+    "unit": "tbsp",
+    "name": "olive oil"
+   },
+   {
+    "qty": 1,
+    "unit": "",
+    "name": "small onion",
+    "plural": "small onions"
+   },
+   {
+    "qty": 1,
+    "unit": "tbsp",
+    "name": "butter"
+   },
+   {
+    "qty": 1,
+    "unit": "lb",
+    "name": "white mushrooms",
+    "metric": {
+     "qty": 450,
+     "unit": "g"
+    }
+   },
+   {
+    "qty": 3,
+    "unit": "clove",
+    "name": "garlic"
+   },
+   {
+    "qty": 3.5,
+    "unit": "cup",
+    "name": "half and a half",
+    "metric": {
+     "qty": 840,
+     "unit": "ml"
+    }
+   },
+   {
+    "qty": 0.25,
+    "unit": "cup",
+    "name": "parsley",
+    "metric": {
+     "qty": 10,
+     "unit": "g"
+    }
+   }
+  ],
+  "steps": [
+   {
+    "title": "Cook pasta",
+    "detail": "Cook the fettuccine in salted boiling water until al dente; drain and set aside."
+   },
+   {
+    "title": "Cook chicken",
+    "detail": "Heat olive oil in a deep pan, add the seasoned chicken and sauté about 5 minutes until cooked through; remove and set aside."
+   },
+   {
+    "title": "Sauté onion",
+    "detail": "Add olive oil and butter to the same pan, add the chopped onion and sauté about 3 minutes until soft."
+   },
+   {
+    "title": "Sauté mushrooms",
+    "detail": "Add the sliced mushrooms and sauté 5 to 7 minutes until the liquid evaporates and they are lightly browned."
+   },
+   {
+    "title": "Simmer sauce",
+    "detail": "Add the minced garlic and stir 30 seconds, then pour in the half and a half, bring to a light boil and simmer 6 to 10 minutes until thickening."
+   },
+   {
+    "title": "Combine chicken and pasta",
+    "detail": "Add the cooked chicken, parsley, salt and pepper, then the drained pasta; stir everything together, cover and rest 10 minutes."
+   },
+   {
+    "title": "Serve",
+    "detail": "Serve warm in bowls, garnished with extra chopped parsley."
+   }
+  ],
+  "notes": [
+   "Half and half can be replaced with equal parts milk and heavy cream."
+  ],
+  "credit": "Sample recipe from Natasha's Kitchen on YouTube, as shown on Cookalong:",
+  "sourceLabel": "Mom's Chicken Fettuccine Alfredo",
+  "sourceUrl": "https://cookalong.dev/v/LPPcNPdq_j4",
+  "slug": "moms-chicken-fettuccine-alfredo",
+  "sourceShort": "Natasha's Kitchen (YouTube), via Cookalong"
+ }
+]
