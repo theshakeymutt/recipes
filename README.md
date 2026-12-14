@@ -11,3 +11,8 @@ Plain HTML/CSS/JS, no build tooling. `public/` is the whole site; host that fold
 Needs python packages segno + reportlab (installed in /workspace/recipe-cards/.venv) and pdftoppm.
 ## Config
 `config.json` base_url = public address of the site, no trailing slash (e.g. https://USER.github.io/shakey-mutt-recipes).
+
+## Publish
+`tools/publish.sh my-recipe.json "Add my recipe"` adds the recipe, rebuilds the site and card, commits and pushes. Pages redeploys on its own.
+`tools/publish.sh` with no file rebuilds everything and regenerates every card.
+Live: https://theshakeymutt.github.io/recipes/
