@@ -45,6 +45,8 @@
 
   var R = root.RECIPE; if (!R) return;
   var base = R.baseServings, sys = "US";
+  var YONE = (R.yieldLabel || "serving").trim();
+  var YMANY = (R.yieldLabelPlural || (YONE + "s")).trim();
   var input = document.getElementById("servings");
   var list = document.getElementById("ingredients");
   var head = document.getElementById("ing-head");
@@ -61,7 +63,7 @@
   function render() {
     var s = servings(), f = s / base, rs = Math.round(s * 100) / 100;
     head.textContent = "Ingredients for " + rs;
-    note.textContent = f === 1 ? "Original batch" : "x" + Math.round(f * 100) / 100 + " of the original " + base;
+    note.textContent = f === 1 ? "Original recipe (" + base + " " + (base === 1 ? YONE : YMANY) + ")" : "x" + Math.round(f * 100) / 100 + " of the original " + base + " " + (base === 1 ? YONE : YMANY);
     list.innerHTML = "";
     R.ingredients.forEach(function (ing) {
       var amt = sys === "Metric" && ing.metric ? metricAmount(ing.metric, f) : usAmount(ing, f);
@@ -71,7 +73,7 @@
       li.appendChild(a); li.appendChild(n); list.appendChild(li);
     });
     var ps = document.getElementById("print-servings");
-    if (ps) ps.textContent = "Scaled for " + rs + " servings";
+    if (ps) ps.textContent = "Scaled for " + rs + " " + (rs === 1 ? YONE : YMANY);
   }
   function bump(d) {
     var s = servings();

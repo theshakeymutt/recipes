@@ -14,7 +14,7 @@ def check(r):
     for i in r["ingredients"]:
         if not i.get("name") or "qty" not in i: sys.exit("Every ingredient needs 'name' and 'qty' (null for 'to taste'): %r" % i)
     for s in r["steps"]:
-        if not s.get("title") or not s.get("detail"): sys.exit("Every step needs 'title' and 'detail': %r" % s)
+        if not s.get("title"): sys.exit("Every step needs 'title' and 'detail': %r" % s)
 
 def main():
     new = json.load(open(sys.argv[1])); check(new)

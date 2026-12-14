@@ -61,6 +61,18 @@ def cat_id(name):
     return "cat-" + slugify(name)
 
 
+def yield_words(r):
+    """(singular, plural) of the yield unit: "servings" by default, or yieldLabel e.g. "batch"."""
+    one = (r.get("yieldLabel") or "serving").strip()
+    many = (r.get("yieldLabelPlural") or (one + "s" if not one.endswith("s") else one)).strip()
+    return one, many
+
+def makes_text(r):
+    one, many = yield_words(r)
+    n = r["baseServings"]
+    return "Makes %s %s" % (n, one if n == 1 else many)
+
+
 E = html.escape
 CATEGORIES = categories(json.load(open(os.path.join(ROOT, "config.json"))))
 ADD_TO = "covekoala98+recipes@mail.grokbot.com"
@@ -95,28 +107,30 @@ def head(title, depth):
 def recipe_page(r, cfg):
     url = recipe_url(cfg, r)
     sample = '<p class="notice notice-screen"><b>Sample recipe.</b> This shows how a Shakey Mutt recipe page works. It is not a house recipe.</p>' if r.get("sample") else ""
-    steps = "".join("<li><b>%s</b>%s</li>" % (E(s["title"]), E(s["detail"])) for s in r["steps"])
+    steps = "".join(("<li><b>%s</b>%s</li>" % (E(s["title"]), E(s.get("detail", "")))) if s.get("detail") else ("<li>%s</li>" % E(s["title"])) for s in r["steps"])
     notes = ""
     if r.get("notes"):
-        notes = "<h2>Notes</h2><ul>%s</ul>" % "".join("<li>%s</li>" % E(n) for n in r["notes"])
+        notes = "<h2>%s</h2><ul>%s</ul>" % (E(r.get("notesHeading", "Notes")), "".join("<li>%s</li>" % E(n) for n in r["notes"]))
     qr = qr_svg(url)
     qrblock = '<h2>Recipe card</h2><div class="qr">%s<p><b>Scan to adjust servings</b></p></div>' % qr if qr else ""
     src = ""
     if r.get("sourceUrl"):
         src = '<p class="src">%s <a href="%s">%s</a></p>' % (E(r.get("credit", "Source:")), E(r["sourceUrl"]), E(r.get("sourceLabel", r["sourceUrl"])))
-    meta = "Makes %s" % r["baseServings"] + (" &middot; " + E(r["equipment"]) if r.get("equipment") else "")
+    meta = E(makes_text(r)) + (" &middot; " + E(r["equipment"]) if r.get("equipment") else "")
+    yone, ymany = yield_words(r)
+    ylab = ymany[:1].upper() + ymany[1:]
     data = json.dumps(r).replace("</", "<\\/")
     return (head(r["title"], 1) + '<span class="badge cat-label">%s</span> ' % E(category_of(r, CATEGORIES)) + ('<span class="badge">Sample recipe</span>' if r.get("sample") else '')
         + "<h1>%s</h1><p class=\"meta\">%s</p>" % (E(r["title"]), meta) + sample
-        + '<div class="scaler"><div class="row"><button id="minus" aria-label="Fewer servings">&minus;</button>'
-          '<input id="servings" type="number" inputmode="decimal" min="1" step="any" value="%s" aria-label="Servings">'
-          '<button id="plus" aria-label="More servings">+</button></div>'
-          '<div class="sub">Servings &middot; <span id="factor"></span></div><div id="warn" hidden>Type a number above 0, up to 1000. Showing the original amounts until then.</div>'
+        + '<div class="scaler"><div class="row"><button id="minus" aria-label="Less">&minus;</button>'
+          '<input id="servings" type="number" inputmode="decimal" min="1" step="any" value="%s" aria-label="%s">'
+          '<button id="plus" aria-label="More">+</button></div>'
+          '<div class="sub">%s &middot; <span id="factor"></span></div><div id="warn" hidden>Type a number above 0, up to 1000. Showing the original amounts until then.</div>'
           '<div class="tools"><span id="units" class="seg"><button data-sys="US" aria-pressed="true">US</button><button data-sys="Metric" aria-pressed="false">Metric</button></span>'
           '<button class="btn" id="reset">Reset</button><button class="btn" id="print">Print card</button></div>'
-          '<p class="only-print" id="print-servings"></p></div>' % r["baseServings"]
+          '<p class="only-print" id="print-servings"></p></div>' % (r["baseServings"], E(ylab), E(ylab))
         + '<h2 id="ing-head">Ingredients</h2><ul class="ing" id="ingredients"></ul>'
-        + "<h2>Method</h2><ol class=\"steps\">%s</ol>" % steps + notes + qrblock + src
+        + "<h2>%s</h2><ol class=\"steps\">%s</ol>" % (E(r.get("methodHeading", "Method")), steps) + notes + qrblock + src
         + '<p class="add-small no-print"><a href="%s">+ Add a recipe</a></p>' % E(add_recipe_href())
         + '</main><script>window.RECIPE=%s;</script><script src="../app.js"></script></body></html>' % data)
 
@@ -130,7 +144,7 @@ def index_page(recipes):
     for k, rs in groups:
         items = "".join(
             '<li data-name="%s"><a href="r/%s.html"><b>%s</b><span class="sub-line">Makes %s%s</span></a></li>' % (
-                E(r["title"].lower(), quote=True), r["slug"], E(r["title"]), r["baseServings"],
+                E(r["title"].lower(), quote=True), r["slug"], E(r["title"]), E(makes_text(r).replace("Makes ", "")),
                 " &middot; <span class=\"badge\">Sample</span>" if r.get("sample") else "")
             for r in sorted(rs, key=lambda r: r["title"].lower()))
         body = ('<ul class="book">%s</ul>' % items) if rs else '<p class="empty-cat">No recipes yet</p>'

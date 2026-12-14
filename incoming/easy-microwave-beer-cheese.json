@@ -1,0 +1,73 @@
+{
+ "title": "Easy Microwave Beer Cheese",
+ "category": "Other",
+ "baseServings": 1,
+ "yieldLabel": "batch",
+ "methodHeading": "Microwave method",
+ "ingredients": [
+  {
+   "qty": 8,
+   "unit": "oz",
+   "name": "sharp cheddar",
+   "note": "shredded",
+   "metric": {
+    "qty": 225,
+    "unit": "g"
+   }
+  },
+  {
+   "qty": 4,
+   "unit": "oz",
+   "name": "cream cheese",
+   "note": "½ cup"
+  },
+  {
+   "qty": 0.25,
+   "unit": "cup",
+   "name": "beer",
+   "note": "lager or ale"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "Dijon mustard"
+  },
+  {
+   "qty": 0.5,
+   "unit": "tsp",
+   "name": "garlic powder"
+  },
+  {
+   "qty": 0.25,
+   "unit": "tsp",
+   "name": "paprika"
+  },
+  {
+   "qty": null,
+   "unit": "",
+   "name": "Pinch of salt"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Put the cream cheese and beer in a microwave-safe bowl. Microwave 30 seconds, then stir."
+  },
+  {
+   "title": "Add the shredded cheddar, mustard, garlic powder, and paprika."
+  },
+  {
+   "title": "Microwave in 20–30 second bursts, stirring very well after each burst."
+  },
+  {
+   "title": "Continue until smooth and creamy—usually 1½–2½ minutes total."
+  },
+  {
+   "title": "If it's too thick, stir in another 1 tablespoon beer at a time."
+  }
+ ],
+ "notesHeading": "Tip and serving note",
+ "notes": [
+  "Tip: Don't microwave it continuously or let it boil—the cheese can separate and become greasy.",
+  "Serving note: Great with pretzels, crackers, chips, or as a dip for veggies."
+ ]
+}

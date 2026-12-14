@@ -20,6 +20,12 @@ def line(i):
     if i.get("metric"): s += " (%g %s)" % (i["metric"]["qty"], i["metric"]["unit"])
     return s, i["name"] + (" (%s)" % i["note"] if i.get("note") else "")
 
+def makes_text(r):
+    one = (r.get("yieldLabel") or "serving").strip()
+    many = (r.get("yieldLabelPlural") or one + "s").strip()
+    n = r["baseServings"]
+    return "Makes %s %s" % (n, one if n == 1 else many)
+
 def category_label(recipe):
     try:
         cfg = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config.json")))
@@ -42,7 +48,7 @@ y = H - 0.85 * inch; c.setFillColorRGB(*INK); fs = 17
 for l in simpleSplit(recipe["title"], "Helvetica-Bold", fs, W - 2 * m):
     c.setFont("Helvetica-Bold", fs); c.drawString(m, y, l); y -= fs + 3
 c.setFont("Helvetica", 10); c.setFillColorRGB(0.35, 0.35, 0.35)
-c.drawString(m, y - 2, "Makes %s servings" % recipe["baseServings"] + ((" \u00b7 " + recipe["equipment"]) if recipe.get("equipment") else "")); y -= 18
+c.drawString(m, y - 2, makes_text(recipe) + ((" \u00b7 " + recipe["equipment"]) if recipe.get("equipment") else "")); y -= 18
 c.setStrokeColorRGB(*BR); c.setLineWidth(1.2); c.line(m, y, W - m, y); y -= 14
 c.setFillColorRGB(*BR); c.setFont("Helvetica-Bold", 10); c.drawString(m, y, "INGREDIENTS"); y -= 13
 c.setFillColorRGB(*INK)
@@ -51,13 +57,21 @@ for i in recipe["ingredients"]:
     c.setFont("Helvetica-Bold", 8.6); c.drawString(m, y, a)
     c.setFont("Helvetica", 8.6); c.drawString(m + 1.35 * inch, y, n); y -= 11.2
 y -= 6
-c.setFillColorRGB(*BR); c.setFont("Helvetica-Bold", 10); c.drawString(m, y, "METHOD"); y -= 12.5
+c.setFillColorRGB(*BR); c.setFont("Helvetica-Bold", 10); c.drawString(m, y, recipe.get("methodHeading", "Method").upper()); y -= 12.5
 c.setFillColorRGB(*INK)
 for k, s in enumerate(recipe["steps"], 1):
     c.setFont("Helvetica-Bold", 8); c.drawString(m, y, "%d." % k)
-    for l in simpleSplit(s["title"] + ": " + s["detail"], "Helvetica", 8, W - 2 * m - 14):
+    for l in simpleSplit((s["title"] + ": " + s["detail"]) if s.get("detail") else s["title"], "Helvetica", 8, W - 2 * m - 14):
         c.setFont("Helvetica", 8); c.drawString(m + 14, y, l); y -= 9.6
     y -= 2.4
+if recipe.get("notes"):
+    y -= 4
+    c.setFillColorRGB(*BR); c.setFont("Helvetica-Bold", 10); c.drawString(m, y, recipe.get("notesHeading", "Notes").upper()); y -= 12.5
+    c.setFillColorRGB(*INK)
+    for n in recipe["notes"]:
+        for l in simpleSplit(n, "Helvetica", 8, W - 2 * m - 14):
+            c.setFont("Helvetica", 8); c.drawString(m + 14, y, l); y -= 9.6
+        y -= 2.4
 if y < 2.2 * inch:
     print("WARNING: card content runs into the QR area; shorten the steps for a printed card.", file=sys.stderr)
 buf = io.BytesIO(); segno.make(url, error="m").save(buf, kind="png", scale=12, border=2); buf.seek(0)
