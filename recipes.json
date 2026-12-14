@@ -320,5 +320,114 @@
    "For extra beer-cheese flavor, use a sharp cheddar and an amber ale. For a milder soup, use a lager."
   ],
   "slug": "beer-cheese-tortellini-soup"
+ },
+ {
+  "title": "Tomato Bisque",
+  "category": "Soups",
+  "submittedBy": "Erika Ray",
+  "baseServings": 1,
+  "yieldLabel": "pan",
+  "equipment": "steamer pan and food processor",
+  "methodHeading": "Directions",
+  "ingredients": [
+   {
+    "qty": 1,
+    "unit": "",
+    "name": "stick of butter",
+    "plural": "sticks of butter"
+   },
+   {
+    "qty": 2,
+    "unit": "",
+    "name": "14 oz can tomato sauce",
+    "plural": "14 oz cans tomato sauce"
+   },
+   {
+    "qty": 2,
+    "unit": "",
+    "name": "14 oz can diced tomatoes",
+    "plural": "14 oz cans diced tomatoes"
+   },
+   {
+    "qty": 6,
+    "unit": "oz",
+    "name": "tomato paste"
+   },
+   {
+    "qty": 4,
+    "unit": "cup",
+    "name": "chicken broth"
+   },
+   {
+    "qty": 2,
+    "unit": "cup",
+    "name": "heavy cream"
+   },
+   {
+    "qty": 2,
+    "unit": "tsp",
+    "name": "salt",
+    "note": "2 to 2½ tsp per pan, to taste"
+   },
+   {
+    "qty": 2,
+    "unit": "tbsp",
+    "name": "garlic powder"
+   },
+   {
+    "qty": 1.5,
+    "unit": "tsp",
+    "name": "black pepper"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "onion powder"
+   },
+   {
+    "qty": 0.25,
+    "unit": "tsp",
+    "name": "red pepper flakes"
+   },
+   {
+    "qty": 3,
+    "unit": "tbsp",
+    "name": "Italian seasoning",
+    "note": "2 tbsp go in the tomato purée"
+   },
+   {
+    "qty": 1,
+    "unit": "tbsp",
+    "name": "sugar",
+    "note": "1 to 2 tbsp per pan; optional, if acidic"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Add 1 stick of butter to the steamer pan to melt."
+   },
+   {
+    "title": "Add the 6 oz can of tomato paste and whisk it into the melted butter."
+   },
+   {
+    "title": "Purée the 2 cans of diced tomatoes in a food processor with 2 tbsp of the Italian seasoning."
+   },
+   {
+    "title": "Put the 2 cans of tomato sauce in the steamer pan."
+   },
+   {
+    "title": "Add the puréed diced tomatoes to the steamer pan as well."
+   },
+   {
+    "title": "Add the chicken broth."
+   },
+   {
+    "title": "Add the heavy cream."
+   },
+   {
+    "title": "Add the rest of the spices and whisk in."
+   }
+  ],
+  "slug": "tomato-bisque"
  }
 ]
