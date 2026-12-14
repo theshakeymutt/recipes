@@ -67,3 +67,4 @@ section.cat{scroll-margin-top:12px}
 section.cat h2{margin-top:22px;padding-bottom:4px;border-bottom:2px solid var(--line)}
 .cat-label{background:var(--brown);color:#fff}
 .sub-line{display:block;color:var(--muted);font-size:15px;margin-top:2px}
+.empty-cat{color:var(--muted);font-style:italic;margin:4px 2px 0}

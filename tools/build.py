@@ -124,7 +124,7 @@ def index_page(recipes):
     groups = []
     for k in CATEGORIES:
         groups.append((k, [r for r in recipes if category_of(r, CATEGORIES) == k]))
-    groups = [(k, rs) for k, rs in groups if rs]  # hide empty headings
+    # every configured heading is shown, even when empty
     jumps = "".join('<a href="#%s">%s</a>' % (cat_id(k), E(k)) for k, rs in groups)
     sections = ""
     for k, rs in groups:
@@ -133,7 +133,8 @@ def index_page(recipes):
                 E(r["title"].lower(), quote=True), r["slug"], E(r["title"]), r["baseServings"],
                 " &middot; <span class=\"badge\">Sample</span>" if r.get("sample") else "")
             for r in sorted(rs, key=lambda r: r["title"].lower()))
-        sections += '<section class="cat" id="%s" data-cat><h2>%s</h2><ul class="book">%s</ul></section>' % (cat_id(k), E(k), items)
+        body = ('<ul class="book">%s</ul>' % items) if rs else '<p class="empty-cat">No recipes yet</p>'
+        sections += '<section class="cat" id="%s" data-cat><h2>%s</h2>%s</section>' % (cat_id(k), E(k), body)
     search = ('<div class="search no-print"><input id="search" type="search" placeholder="Search recipes" '
               'aria-label="Search recipes by name" autocomplete="off"></div>') if recipes else ""
     nav = '<nav class="jumps no-print" aria-label="Jump to a heading">%s</nav>' % jumps if len(groups) > 0 else ""
@@ -157,12 +158,14 @@ SEARCH_JS = """<script>
         li.hidden = !ok;
         if (ok) shown++;
       });
-      sec.hidden = shown === 0;
+      // while searching, hide sections with no match; with an empty box, show every heading
+      var hide = q !== "" && shown === 0;
+      sec.hidden = hide;
       var jump = document.querySelector('.jumps a[href="#' + sec.id + '"]');
-      if (jump) jump.hidden = shown === 0;
+      if (jump) jump.hidden = hide;
       if (shown) any = true;
     });
-    if (none) none.hidden = any;
+    if (none) none.hidden = any || q === "";
   });
 })();
 </script>"""
