@@ -195,5 +195,130 @@
    "Serving note: Great with pretzels, crackers, chips, or as a dip for veggies."
   ],
   "slug": "easy-microwave-beer-cheese"
+ },
+ {
+  "title": "Beer Cheese Tortellini Soup",
+  "category": "Soups",
+  "submittedBy": "Erika Ray",
+  "baseServings": 6,
+  "time": "about 35 minutes",
+  "methodHeading": "Directions",
+  "ingredients": [
+   {
+    "qty": 1,
+    "unit": "lb",
+    "name": "refrigerated cheese tortellini"
+   },
+   {
+    "qty": 4,
+    "unit": "tbsp",
+    "name": "butter"
+   },
+   {
+    "qty": 1,
+    "unit": "",
+    "name": "small onion",
+    "plural": "small onions",
+    "note": "diced"
+   },
+   {
+    "qty": 2,
+    "unit": "clove",
+    "name": "garlic",
+    "note": "minced"
+   },
+   {
+    "qty": 0.25,
+    "unit": "cup",
+    "name": "all-purpose flour"
+   },
+   {
+    "qty": 2,
+    "unit": "cup",
+    "name": "chicken broth"
+   },
+   {
+    "qty": 1.5,
+    "unit": "cup",
+    "name": "beer",
+    "note": "a lager or amber works well"
+   },
+   {
+    "qty": 2,
+    "unit": "cup",
+    "name": "whole milk"
+   },
+   {
+    "qty": 2,
+    "unit": "cup",
+    "name": "shredded sharp cheddar cheese"
+   },
+   {
+    "qty": 0.5,
+    "unit": "cup",
+    "name": "shredded Monterey Jack or Gruyère"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "Dijon mustard"
+   },
+   {
+    "qty": 0.5,
+    "unit": "tsp",
+    "name": "smoked paprika"
+   },
+   {
+    "qty": 0.5,
+    "unit": "tsp",
+    "name": "salt"
+   },
+   {
+    "qty": 0.25,
+    "unit": "tsp",
+    "name": "black pepper"
+   },
+   {
+    "qty": 0.5,
+    "unit": "cup",
+    "name": "heavy cream"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Optional for topping: cooked bacon, green onions, or parsley"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Melt butter in a large pot over medium heat. Add onion and cook 4–5 minutes until soft. Add garlic and cook 30 seconds."
+   },
+   {
+    "title": "Whisk in flour and cook for about 1 minute."
+   },
+   {
+    "title": "Slowly whisk in the chicken broth and beer. Bring to a gentle simmer."
+   },
+   {
+    "title": "Add milk, Dijon, smoked paprika, salt, and pepper. Simmer 5–7 minutes, stirring occasionally."
+   },
+   {
+    "title": "Add the tortellini and cook according to the package directions, usually 3–5 minutes."
+   },
+   {
+    "title": "Reduce heat to low. Stir in the heavy cream, then gradually add the cheeses, stirring until melted and smooth."
+   },
+   {
+    "title": "Don't let the soup boil after adding the cheese, or it can turn grainy."
+   },
+   {
+    "title": "Top with bacon and green onions or parsley if desired."
+   }
+  ],
+  "notesHeading": "Tip/notes",
+  "notes": [
+   "For extra beer-cheese flavor, use a sharp cheddar and an amber ale. For a milder soup, use a lager."
+  ],
+  "slug": "beer-cheese-tortellini-soup"
  }
 ]

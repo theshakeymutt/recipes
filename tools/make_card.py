@@ -48,7 +48,7 @@ y = H - 0.85 * inch; c.setFillColorRGB(*INK); fs = 17
 for l in simpleSplit(recipe["title"], "Helvetica-Bold", fs, W - 2 * m):
     c.setFont("Helvetica-Bold", fs); c.drawString(m, y, l); y -= fs + 3
 c.setFont("Helvetica", 10); c.setFillColorRGB(0.35, 0.35, 0.35)
-c.drawString(m, y - 2, makes_text(recipe) + ((" \u00b7 " + recipe["equipment"]) if recipe.get("equipment") else "")); y -= 18
+c.drawString(m, y - 2, makes_text(recipe) + ((" \u00b7 " + recipe["equipment"]) if recipe.get("equipment") else "") + ((" \u00b7 " + recipe["time"]) if recipe.get("time") else "")); y -= 18
 c.setStrokeColorRGB(*BR); c.setLineWidth(1.2); c.line(m, y, W - m, y); y -= 14
 c.setFillColorRGB(*BR); c.setFont("Helvetica-Bold", 10); c.drawString(m, y, "INGREDIENTS"); y -= 13
 c.setFillColorRGB(*INK)
@@ -83,6 +83,7 @@ for k, l in enumerate(simpleSplit("Opens this recipe on your phone. Set the serv
     c.drawString(m, 1.2 * inch - k * 9, l)
 c.setFont("Helvetica", 6.5)
 if recipe.get("sourceLabel"): c.drawString(m, 0.3 * inch, "Source: " + recipe.get("sourceShort", recipe["sourceLabel"]))
+elif recipe.get("submittedBy"): c.drawString(m, 0.3 * inch, "Submitted by " + recipe["submittedBy"])
 c.showPage(); c.save()
 subprocess.check_call(["pdftoppm", "-png", "-r", "300", "-singlefile", out + ".pdf", out])
 print("Wrote", out + ".pdf and", out + ".png")

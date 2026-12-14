@@ -116,7 +116,7 @@ def recipe_page(r, cfg):
     src = ""
     if r.get("sourceUrl"):
         src = '<p class="src">%s <a href="%s">%s</a></p>' % (E(r.get("credit", "Source:")), E(r["sourceUrl"]), E(r.get("sourceLabel", r["sourceUrl"])))
-    meta = E(makes_text(r)) + (" &middot; " + E(r["equipment"]) if r.get("equipment") else "")
+    meta = E(makes_text(r)) + (" &middot; " + E(r["equipment"]) if r.get("equipment") else "") + (" &middot; " + E(r["time"]) if r.get("time") else "") + (" &middot; Submitted by " + E(r["submittedBy"]) if r.get("submittedBy") else "")
     yone, ymany = yield_words(r)
     ylab = ymany[:1].upper() + ymany[1:]
     data = json.dumps(r).replace("</", "<\\/")
