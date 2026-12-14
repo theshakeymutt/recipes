@@ -1,1 +1,23 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Shakey Mutt recipe book</title><link rel="stylesheet" href="style.css"></head><body><header class="brand"><a href="index.html">The Shakey Mutt &middot; Recipe book</a></header><main><h1>Recipe book</h1><p class="meta">Open a recipe, set the servings, and every amount scales.</p><ul class="book"><li><a href="r/moms-chicken-fettuccine-alfredo.html"><b>Mom&#x27;s Chicken Fettuccine Alfredo</b> &middot; makes 6 &middot; <span class="badge">Sample</span></a></li></ul><div class="add-box"><a class="add-btn" href="mailto:covekoala98%2Brecipes@mail.grokbot.com?subject=New%20recipe%3A%20&amp;body=Recipe%20name%3A%20%0AYour%20name%3A%20%0AServings%20this%20makes%3A%20%0A%0AIngredients%20%28one%20per%20line%20with%20amounts%29%3A%0A%0A%0ASteps%3A%0A%0A%0ANotes%3A%0A%0ANo%20time%20to%20type%20it%3F%20Staff%20can%20attach%20a%20photo%20of%20a%20recipe%20card%20instead.%0A">+ Add a recipe</a><p class="add-note">Email a recipe (or a photo of one) and it’ll show up here with a printable card.</p></div></main></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Shakey Mutt recipe book</title><link rel="stylesheet" href="style.css"></head><body><header class="brand"><a href="index.html">The Shakey Mutt &middot; Recipe book</a></header><main><h1>Recipe book</h1><p class="meta">Open a recipe, set the servings, and every amount scales.</p><div class="search no-print"><input id="search" type="search" placeholder="Search recipes" aria-label="Search recipes by name" autocomplete="off"></div><nav class="jumps no-print" aria-label="Jump to a heading"><a href="#cat-daily-mains">Daily Mains</a></nav><section class="cat" id="cat-daily-mains" data-cat><h2>Daily Mains</h2><ul class="book"><li data-name="mom&#x27;s chicken fettuccine alfredo"><a href="r/moms-chicken-fettuccine-alfredo.html"><b>Mom&#x27;s Chicken Fettuccine Alfredo</b><span class="sub-line">Makes 6 &middot; <span class="badge">Sample</span></span></a></li></ul></section><p id="no-match" class="meta" hidden>No recipes match that search.</p><div class="add-box"><a class="add-btn" href="mailto:covekoala98%2Brecipes@mail.grokbot.com?subject=New%20recipe%3A%20&amp;body=Recipe%20name%3A%20%0ACategory%20%28Daily%20Mains%2C%20Soups%2C%20Salad%20Dressings%2C%20or%20Other%29%3A%20%0AYour%20name%3A%20%0AServings%20this%20makes%3A%20%0A%0AIngredients%20%28one%20per%20line%20with%20amounts%29%3A%0A%0A%0ASteps%3A%0A%0A%0ANotes%3A%0A%0ANo%20time%20to%20type%20it%3F%20Staff%20can%20attach%20a%20photo%20of%20a%20recipe%20card%20instead.%0A">+ Add a recipe</a><p class="add-note">Email a recipe (or a photo of one) and it’ll show up here with a printable card.</p></div><script>
+(function () {
+  var box = document.getElementById("search");
+  if (!box) return;
+  var none = document.getElementById("no-match");
+  box.addEventListener("input", function () {
+    var q = box.value.trim().toLowerCase(), any = false;
+    Array.prototype.forEach.call(document.querySelectorAll("section.cat"), function (sec) {
+      var shown = 0;
+      Array.prototype.forEach.call(sec.querySelectorAll("li[data-name]"), function (li) {
+        var ok = !q || li.getAttribute("data-name").indexOf(q) !== -1;
+        li.hidden = !ok;
+        if (ok) shown++;
+      });
+      sec.hidden = shown === 0;
+      var jump = document.querySelector('.jumps a[href="#' + sec.id + '"]');
+      if (jump) jump.hidden = shown === 0;
+      if (shown) any = true;
+    });
+    if (none) none.hidden = any;
+  });
+})();
+</script></main></body></html>

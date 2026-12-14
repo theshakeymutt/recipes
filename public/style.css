@@ -59,3 +59,11 @@ ul.book li a b{display:block;font-size:19px;color:var(--brown)}
 .add-btn{display:block;background:var(--brown);color:#fff!important;text-decoration:none;font-weight:700;font-size:19px;padding:16px 18px;border-radius:14px;min-height:52px}
 .add-note{color:var(--muted);font-size:14px;margin:10px 4px 0}
 .add-small{text-align:center;margin:28px 0 0;font-size:15px}
+.search{margin:0 0 12px}
+.search input{width:100%;font:inherit;font-size:17px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;min-height:48px}
+.jumps{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}
+.jumps a{display:inline-block;padding:8px 14px;border:1px solid var(--brown);border-radius:99px;color:var(--brown);text-decoration:none;font-weight:600;font-size:15px;background:#fff}
+section.cat{scroll-margin-top:12px}
+section.cat h2{margin-top:22px;padding-bottom:4px;border-bottom:2px solid var(--line)}
+.cat-label{background:var(--brown);color:#fff}
+.sub-line{display:block;color:var(--muted);font-size:15px;margin-top:2px}

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Make a half-letter recipe card (PDF + PNG) with a QR code. Usage: make_card.py <recipe.json> <url> <out-basename>
 Needs reportlab + segno (and pdftoppm for the PNG)."""
-import io, json, subprocess, sys
+import io, json, os, subprocess, sys
 import segno
 from reportlab.lib.pagesizes import inch
 from reportlab.pdfgen import canvas
@@ -20,13 +20,24 @@ def line(i):
     if i.get("metric"): s += " (%g %s)" % (i["metric"]["qty"], i["metric"]["unit"])
     return s, i["name"] + (" (%s)" % i["note"] if i.get("note") else "")
 
+def category_label(recipe):
+    try:
+        cfg = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config.json")))
+        cats = cfg.get("categories") or ["Daily Mains", "Soups", "Salad Dressings", "Other"]
+    except Exception:
+        cats = ["Daily Mains", "Soups", "Salad Dressings", "Other"]
+    c = (recipe.get("category") or "").strip().lower()
+    for k in cats:
+        if k.lower() == c: return k
+    return "Other" if "Other" in cats else cats[-1]
+
 W, H = 5.5 * inch, 8.5 * inch
 c = canvas.Canvas(out + ".pdf", pagesize=(W, H))
 m = 0.35 * inch; BR = (0.36, 0.2, 0.1); INK = (0.12, 0.12, 0.12)
 c.setFillColorRGB(*BR); c.rect(0, H - 0.5 * inch, W, 0.5 * inch, stroke=0, fill=1)
 c.setFillColorRGB(1, 1, 1); c.setFont("Helvetica-Bold", 11); c.drawString(m, H - 0.32 * inch, "THE SHAKEY MUTT  \u00b7  RECIPE CARD")
-if recipe.get("sample"):
-    c.setFont("Helvetica-Bold", 8); c.drawRightString(W - m, H - 0.32 * inch, "SAMPLE")
+c.setFont("Helvetica-Bold", 8)
+c.drawRightString(W - m, H - 0.32 * inch, category_label(recipe).upper() + ("  \u00b7  SAMPLE" if recipe.get("sample") else ""))
 y = H - 0.85 * inch; c.setFillColorRGB(*INK); fs = 17
 for l in simpleSplit(recipe["title"], "Helvetica-Bold", fs, W - 2 * m):
     c.setFont("Helvetica-Bold", fs); c.drawString(m, y, l); y -= fs + 3

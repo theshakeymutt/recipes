@@ -1,4 +1,10 @@
 {
  "site_name": "The Shakey Mutt",
- "base_url": "https://theshakeymutt.github.io/recipes"
+ "base_url": "https://theshakeymutt.github.io/recipes",
+ "categories": [
+  "Daily Mains",
+  "Soups",
+  "Salad Dressings",
+  "Other"
+ ]
 }
