@@ -1,0 +1,147 @@
+{
+ "title": "Creamy Cheeseburger Soup",
+ "slug": "creamy-cheeseburger-soup",
+ "category": "Soups",
+ "baseServings": 8,
+ "equipment": "steamer, 4\" deep half hotel pan",
+ "time": "about 1 hour 20 minutes",
+ "methodHeading": "Steamer method",
+ "ingredients": [
+  {
+   "qty": 2,
+   "unit": "lb",
+   "name": "ground beef",
+   "note": "80/20"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "salt",
+   "plural": "salt",
+   "note": "for the beef"
+  },
+  {
+   "qty": 0.5,
+   "unit": "tsp",
+   "name": "black pepper",
+   "plural": "black pepper",
+   "note": "for the beef"
+  },
+  {
+   "qty": 4,
+   "unit": "tbsp",
+   "name": "butter"
+  },
+  {
+   "qty": 1,
+   "unit": "",
+   "name": "medium onion",
+   "plural": "medium onions",
+   "note": "diced"
+  },
+  {
+   "qty": 1,
+   "unit": "cup",
+   "name": "carrots",
+   "note": "diced"
+  },
+  {
+   "qty": 1,
+   "unit": "cup",
+   "name": "celery",
+   "note": "diced"
+  },
+  {
+   "qty": 3,
+   "unit": "clove",
+   "name": "garlic",
+   "plural": "garlic",
+   "note": "minced"
+  },
+  {
+   "qty": 0.33,
+   "unit": "cup",
+   "name": "all-purpose flour"
+  },
+  {
+   "qty": 5,
+   "unit": "cup",
+   "name": "beef broth",
+   "note": "or water plus 5 tsp beef bouillon"
+  },
+  {
+   "qty": 1.5,
+   "unit": "lb",
+   "name": "russet potatoes",
+   "note": "peeled and cut in 1/2-inch dice"
+  },
+  {
+   "qty": 1,
+   "unit": "tbsp",
+   "name": "tomato paste"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "Worcestershire sauce"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "dried mustard",
+   "note": "or 1 tbsp Dijon"
+  },
+  {
+   "qty": 8,
+   "unit": "oz",
+   "name": "cream cheese",
+   "note": "cubed"
+  },
+  {
+   "qty": 1,
+   "unit": "cup",
+   "name": "heavy cream"
+  },
+  {
+   "qty": 2,
+   "unit": "cup",
+   "name": "shredded cheddar cheese"
+  },
+  {
+   "qty": null,
+   "unit": "",
+   "name": "Salt and black pepper, to taste"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Spread the ground beef in a 2\" deep half hotel pan, breaking it into chunks, and season with the salt and pepper. Cover with foil and steam 20–25 minutes, until it reaches 160°F. Drain off the fat, then crumble the beef."
+  },
+  {
+   "title": "In a 4\" deep half hotel pan, combine the butter, onion, carrots and celery. Cover with foil and steam 12–15 minutes, until tender. Stir in the garlic and steam, uncovered, 2 minutes."
+  },
+  {
+   "title": "Sprinkle the flour over the vegetables and stir until no dry flour remains. Slowly whisk in the beef broth until smooth."
+  },
+  {
+   "title": "Stir in the potatoes, tomato paste, Worcestershire, dried mustard and crumbled beef. Cover with foil and steam 25–30 minutes, stirring halfway, until the potatoes are tender."
+  },
+  {
+   "title": "Whisk in the cream cheese until melted and smooth."
+  },
+  {
+   "title": "Stir in the heavy cream and steam, uncovered, 5 minutes, until hot."
+  },
+  {
+   "title": "Add the cheddar a handful at a time, stirring until melted. Taste and adjust the salt and pepper."
+  }
+ ],
+ "notesHeading": "Notes",
+ "notes": [
+  "Top with diced pickles, crumbled bacon or sliced green onions.",
+  "Steamer times vary by unit: check that the ground beef reaches 160°F before serving."
+ ],
+ "credit": "Credit:",
+ "sourceLabel": "The Shakey Mutt original",
+ "sourceShort": "The Shakey Mutt original"
+}

@@ -1,0 +1,129 @@
+{
+ "title": "Creamy Chicken Paprikash Soup",
+ "slug": "creamy-chicken-paprikash-soup",
+ "category": "Soups",
+ "baseServings": 6,
+ "equipment": "steamer, 4\" deep half hotel pan",
+ "time": "about 1 hour 10 minutes",
+ "methodHeading": "Steamer method",
+ "ingredients": [
+  {
+   "qty": 1.5,
+   "unit": "lb",
+   "name": "boneless, skinless chicken thighs",
+   "note": "boneless breasts also work"
+  },
+  {
+   "qty": 1,
+   "unit": "tbsp",
+   "name": "sweet paprika"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "salt",
+   "plural": "salt"
+  },
+  {
+   "qty": 0.5,
+   "unit": "tsp",
+   "name": "black pepper",
+   "plural": "black pepper"
+  },
+  {
+   "qty": 3,
+   "unit": "tbsp",
+   "name": "butter"
+  },
+  {
+   "qty": 1,
+   "unit": "",
+   "name": "medium onion",
+   "plural": "medium onions",
+   "note": "diced"
+  },
+  {
+   "qty": 1,
+   "unit": "",
+   "name": "red bell pepper",
+   "plural": "red bell peppers",
+   "note": "diced (optional)"
+  },
+  {
+   "qty": 3,
+   "unit": "clove",
+   "name": "garlic",
+   "plural": "garlic",
+   "note": "minced"
+  },
+  {
+   "qty": 2,
+   "unit": "tbsp",
+   "name": "tomato paste"
+  },
+  {
+   "qty": 2,
+   "unit": "tbsp",
+   "name": "sweet paprika",
+   "note": "for the soup"
+  },
+  {
+   "qty": 5,
+   "unit": "cup",
+   "name": "chicken broth",
+   "note": "or water plus 5 tsp chicken bouillon"
+  },
+  {
+   "qty": 6,
+   "unit": "oz",
+   "name": "wide egg noodles"
+  },
+  {
+   "qty": 8,
+   "unit": "oz",
+   "name": "cream cheese",
+   "note": "cubed"
+  },
+  {
+   "qty": 1,
+   "unit": "cup",
+   "name": "heavy cream"
+  },
+  {
+   "qty": null,
+   "unit": "",
+   "name": "Salt and pepper, to taste"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Season the chicken thighs with 1 tbsp paprika, salt and pepper, place them in a 2\" deep half hotel pan, cover with foil and steam 25–30 minutes, until they reach 165°F. Rest 5 minutes, then cut into bite-size pieces."
+  },
+  {
+   "title": "Meanwhile, put the egg noodles in a 2\" deep perforated hotel pan set over a solid pan, or in a solid pan with water to cover by 1 inch. Steam 12–15 minutes, until tender, then drain."
+  },
+  {
+   "title": "In a 4\" deep half hotel pan, combine the butter, onion and bell pepper. Cover with foil and steam 12 minutes, until soft. Stir in the garlic, tomato paste and the remaining 2 tbsp paprika and steam, uncovered, 2 minutes, until fragrant."
+  },
+  {
+   "title": "Whisk in the chicken broth until smooth. Cover and steam 12 minutes."
+  },
+  {
+   "title": "Whisk in the cream cheese until smooth, then stir in the chicken."
+  },
+  {
+   "title": "Stir in the heavy cream and steam, uncovered, 3–5 minutes, until hot and creamy. Taste and adjust the salt and pepper."
+  },
+  {
+   "title": "Stir in the drained noodles just before serving."
+  }
+ ],
+ "notesHeading": "Notes",
+ "notes": [
+  "Use sweet (not smoked or hot) paprika for the classic flavor.",
+  "Steamer times vary by unit: check that the chicken reaches 165°F before serving."
+ ],
+ "credit": "Credit:",
+ "sourceLabel": "The Shakey Mutt original",
+ "sourceShort": "The Shakey Mutt original"
+}

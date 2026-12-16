@@ -1,0 +1,137 @@
+{
+ "title": "Creamy Chicken Enchilada Soup",
+ "slug": "creamy-chicken-enchilada-soup",
+ "category": "Soups",
+ "baseServings": 8,
+ "equipment": "steamer, 4\" deep half hotel pan",
+ "time": "about 1 hour 10 minutes",
+ "methodHeading": "Steamer method",
+ "ingredients": [
+  {
+   "qty": 2,
+   "unit": "lb",
+   "name": "boneless, skinless chicken breasts"
+  },
+  {
+   "qty": 1,
+   "unit": "tbsp",
+   "name": "chili powder"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "ground cumin"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "salt",
+   "plural": "salt"
+  },
+  {
+   "qty": 4,
+   "unit": "tbsp",
+   "name": "butter"
+  },
+  {
+   "qty": 1,
+   "unit": "",
+   "name": "medium onion",
+   "plural": "medium onions",
+   "note": "diced"
+  },
+  {
+   "qty": 1,
+   "unit": "",
+   "name": "red bell pepper",
+   "plural": "red bell peppers",
+   "note": "diced (optional)"
+  },
+  {
+   "qty": 3,
+   "unit": "clove",
+   "name": "garlic",
+   "plural": "garlic",
+   "note": "minced"
+  },
+  {
+   "qty": 2,
+   "unit": "tbsp",
+   "name": "tomato paste"
+  },
+  {
+   "qty": 4,
+   "unit": "cup",
+   "name": "chicken broth",
+   "note": "or water plus 4 tsp chicken bouillon"
+  },
+  {
+   "qty": 1,
+   "unit": "",
+   "name": "15 oz can tomato sauce"
+  },
+  {
+   "qty": 1,
+   "unit": "",
+   "name": "4 oz can diced green chiles"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "dried oregano",
+   "plural": "dried oregano"
+  },
+  {
+   "qty": 8,
+   "unit": "oz",
+   "name": "cream cheese",
+   "note": "cubed"
+  },
+  {
+   "qty": 1,
+   "unit": "cup",
+   "name": "heavy cream"
+  },
+  {
+   "qty": 1.5,
+   "unit": "cup",
+   "name": "shredded cheddar or Mexican cheese blend"
+  },
+  {
+   "qty": null,
+   "unit": "",
+   "name": "Salt, to taste"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Season the chicken with the chili powder, cumin and salt, place it in a 2\" deep half hotel pan, cover with foil and steam 25–30 minutes, until it reaches 165°F. Rest 5 minutes, then shred with two forks."
+  },
+  {
+   "title": "In a 4\" deep half hotel pan, combine the butter, onion and bell pepper. Cover with foil and steam 12 minutes, until soft. Stir in the garlic and tomato paste and steam, uncovered, 2 minutes."
+  },
+  {
+   "title": "Add the chicken broth, tomato sauce, green chiles and oregano and whisk until smooth. Cover and steam 15 minutes."
+  },
+  {
+   "title": "Whisk in the cream cheese until smooth, then stir in the shredded chicken."
+  },
+  {
+   "title": "Stir in the heavy cream and steam, uncovered, 5 minutes, until hot."
+  },
+  {
+   "title": "Add the shredded cheese a handful at a time, stirring until melted and smooth."
+  },
+  {
+   "title": "Taste and adjust the salt."
+  }
+ ],
+ "notesHeading": "Notes",
+ "notes": [
+  "Top with crushed tortilla chips, extra cheese or a dollop of sour cream.",
+  "Steamer times vary by unit: check that the chicken reaches 165°F before serving."
+ ],
+ "credit": "Credit:",
+ "sourceLabel": "The Shakey Mutt original",
+ "sourceShort": "The Shakey Mutt original"
+}

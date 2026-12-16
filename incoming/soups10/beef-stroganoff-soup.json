@@ -1,0 +1,138 @@
+{
+ "title": "Beef Stroganoff Soup",
+ "slug": "beef-stroganoff-soup",
+ "category": "Soups",
+ "baseServings": 8,
+ "equipment": "steamer, 4\" deep half hotel pan",
+ "time": "about 1 hour 15 minutes",
+ "methodHeading": "Steamer method",
+ "ingredients": [
+  {
+   "qty": 2,
+   "unit": "lb",
+   "name": "ground beef",
+   "note": "80/20"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "salt",
+   "plural": "salt",
+   "note": "for the beef"
+  },
+  {
+   "qty": 0.5,
+   "unit": "tsp",
+   "name": "black pepper",
+   "plural": "black pepper",
+   "note": "for the beef"
+  },
+  {
+   "qty": 4,
+   "unit": "tbsp",
+   "name": "butter"
+  },
+  {
+   "qty": 1,
+   "unit": "",
+   "name": "medium onion",
+   "plural": "medium onions",
+   "note": "diced"
+  },
+  {
+   "qty": 8,
+   "unit": "oz",
+   "name": "mushrooms",
+   "note": "sliced (optional)"
+  },
+  {
+   "qty": 3,
+   "unit": "clove",
+   "name": "garlic",
+   "plural": "garlic",
+   "note": "minced"
+  },
+  {
+   "qty": 0.25,
+   "unit": "cup",
+   "name": "all-purpose flour"
+  },
+  {
+   "qty": 6,
+   "unit": "cup",
+   "name": "beef broth",
+   "note": "or water plus 2 tbsp beef bouillon"
+  },
+  {
+   "qty": 1,
+   "unit": "tbsp",
+   "name": "Worcestershire sauce"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "Dijon mustard"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "dried thyme",
+   "plural": "dried thyme"
+  },
+  {
+   "qty": 6,
+   "unit": "oz",
+   "name": "egg noodles"
+  },
+  {
+   "qty": 4,
+   "unit": "oz",
+   "name": "cream cheese",
+   "note": "cubed"
+  },
+  {
+   "qty": 1,
+   "unit": "cup",
+   "name": "heavy cream"
+  },
+  {
+   "qty": null,
+   "unit": "",
+   "name": "Salt and black pepper, to taste"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Spread the ground beef in a 2\" deep half hotel pan, breaking it into chunks, and season with the salt and pepper. Cover with foil and steam 20–25 minutes, until it reaches 160°F. Drain off the fat, then crumble the beef into small pieces."
+  },
+  {
+   "title": "Meanwhile, put the egg noodles in a 2\" deep perforated hotel pan set over a solid pan, or in a solid pan with water to cover by 1 inch. Steam 12–15 minutes, until tender, then drain."
+  },
+  {
+   "title": "In a 4\" deep half hotel pan, combine the butter, onion and mushrooms. Cover with foil and steam 12–15 minutes, until soft. Stir in the garlic and steam, uncovered, 2 minutes."
+  },
+  {
+   "title": "Sprinkle the flour over the vegetables and stir until no dry flour remains. Slowly whisk in the beef broth until smooth."
+  },
+  {
+   "title": "Stir in the Worcestershire, Dijon, thyme and crumbled beef. Cover and steam 15 minutes."
+  },
+  {
+   "title": "Whisk in the cream cheese until smooth."
+  },
+  {
+   "title": "Stir in the heavy cream and steam, uncovered, 5 minutes, until hot and creamy. Taste and adjust the salt and pepper."
+  },
+  {
+   "title": "Stir in the drained noodles just before serving."
+  }
+ ],
+ "notesHeading": "Notes",
+ "notes": [
+  "Mushrooms are optional but give the classic stroganoff flavor.",
+  "Steamer times vary by unit: check that the ground beef reaches 160°F before serving."
+ ],
+ "credit": "Credit:",
+ "sourceLabel": "The Shakey Mutt original",
+ "sourceShort": "The Shakey Mutt original"
+}

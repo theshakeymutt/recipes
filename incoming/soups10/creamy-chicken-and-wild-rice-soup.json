@@ -1,0 +1,137 @@
+{
+ "title": "Creamy Chicken and Wild Rice Soup",
+ "slug": "creamy-chicken-and-wild-rice-soup",
+ "category": "Soups",
+ "baseServings": 8,
+ "equipment": "steamer, 4\" deep half hotel pan",
+ "time": "about 1 hour 30 minutes",
+ "methodHeading": "Steamer method",
+ "ingredients": [
+  {
+   "qty": 2,
+   "unit": "lb",
+   "name": "boneless, skinless chicken breasts"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "salt",
+   "plural": "salt",
+   "note": "for the chicken"
+  },
+  {
+   "qty": 0.5,
+   "unit": "tsp",
+   "name": "black pepper",
+   "plural": "black pepper",
+   "note": "for the chicken"
+  },
+  {
+   "qty": 4,
+   "unit": "tbsp",
+   "name": "butter"
+  },
+  {
+   "qty": 1,
+   "unit": "",
+   "name": "medium onion",
+   "plural": "medium onions",
+   "note": "diced"
+  },
+  {
+   "qty": 1,
+   "unit": "cup",
+   "name": "carrots",
+   "note": "diced"
+  },
+  {
+   "qty": 1,
+   "unit": "cup",
+   "name": "celery",
+   "note": "diced"
+  },
+  {
+   "qty": 3,
+   "unit": "clove",
+   "name": "garlic",
+   "plural": "garlic",
+   "note": "minced"
+  },
+  {
+   "qty": 0.25,
+   "unit": "cup",
+   "name": "all-purpose flour"
+  },
+  {
+   "qty": 6,
+   "unit": "cup",
+   "name": "chicken broth",
+   "note": "or water plus 2 tbsp chicken bouillon"
+  },
+  {
+   "qty": 1,
+   "unit": "cup",
+   "name": "wild rice blend",
+   "note": "rinsed"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "dried thyme",
+   "plural": "dried thyme"
+  },
+  {
+   "qty": 0.5,
+   "unit": "tsp",
+   "name": "dried sage",
+   "plural": "dried sage"
+  },
+  {
+   "qty": 4,
+   "unit": "oz",
+   "name": "cream cheese",
+   "note": "cubed"
+  },
+  {
+   "qty": 1,
+   "unit": "cup",
+   "name": "heavy cream"
+  },
+  {
+   "qty": null,
+   "unit": "",
+   "name": "Salt and black pepper, to taste"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Season the chicken breasts with the salt and pepper and lay them in a 2\" deep half hotel pan. Cover with foil and steam 25–30 minutes, until the thickest part reaches 165°F. Let rest 5 minutes, then chop into bite-size pieces."
+  },
+  {
+   "title": "In a 4\" deep half hotel pan, combine the butter, onion, carrots and celery. Cover with foil and steam 15 minutes, until the vegetables are tender. Stir in the garlic and steam, uncovered, 2 minutes."
+  },
+  {
+   "title": "Sprinkle the flour over the vegetables and stir well to make a paste with the butter. Slowly whisk in the chicken broth until smooth."
+  },
+  {
+   "title": "Stir in the wild rice blend, thyme and sage. Cover with foil and steam 40–45 minutes, stirring halfway, until the rice is tender and split open."
+  },
+  {
+   "title": "Whisk in the cream cheese until melted and smooth, then stir in the chopped chicken."
+  },
+  {
+   "title": "Stir in the heavy cream and steam, uncovered, 5 minutes, until hot and creamy. Do not let it boil hard."
+  },
+  {
+   "title": "Taste and adjust the salt and pepper. If it is too thick, thin it with a splash of broth."
+  }
+ ],
+ "notesHeading": "Notes",
+ "notes": [
+  "Leftover cooked or rotisserie chicken works too: use about 4 cups chopped and add it with the cream cheese.",
+  "Steamer times vary by unit: check that the chicken reaches 165°F before serving."
+ ],
+ "credit": "Credit:",
+ "sourceLabel": "The Shakey Mutt original",
+ "sourceShort": "The Shakey Mutt original"
+}

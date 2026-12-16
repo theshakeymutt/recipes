@@ -1,0 +1,135 @@
+{
+ "title": "Marry Me Chicken Soup",
+ "slug": "marry-me-chicken-soup",
+ "category": "Soups",
+ "baseServings": 6,
+ "equipment": "steamer, 4\" deep half hotel pan",
+ "time": "about 1 hour 10 minutes",
+ "methodHeading": "Steamer method",
+ "ingredients": [
+  {
+   "qty": 1.5,
+   "unit": "lb",
+   "name": "boneless, skinless chicken breasts"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "salt",
+   "plural": "salt"
+  },
+  {
+   "qty": 0.5,
+   "unit": "tsp",
+   "name": "black pepper",
+   "plural": "black pepper"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "Italian seasoning",
+   "plural": "Italian seasoning"
+  },
+  {
+   "qty": 2,
+   "unit": "tbsp",
+   "name": "butter"
+  },
+  {
+   "qty": 1,
+   "unit": "",
+   "name": "small onion",
+   "plural": "small onions",
+   "note": "diced"
+  },
+  {
+   "qty": 4,
+   "unit": "clove",
+   "name": "garlic",
+   "plural": "garlic",
+   "note": "minced"
+  },
+  {
+   "qty": 2,
+   "unit": "tbsp",
+   "name": "tomato paste"
+  },
+  {
+   "qty": 4,
+   "unit": "cup",
+   "name": "chicken broth",
+   "note": "or water plus 4 tsp chicken bouillon"
+  },
+  {
+   "qty": 0.5,
+   "unit": "cup",
+   "name": "sun-dried tomatoes in oil",
+   "note": "drained and chopped"
+  },
+  {
+   "qty": 0.5,
+   "unit": "tsp",
+   "name": "red pepper flakes",
+   "plural": "red pepper flakes"
+  },
+  {
+   "qty": 6,
+   "unit": "oz",
+   "name": "small pasta shells or ditalini"
+  },
+  {
+   "qty": 8,
+   "unit": "oz",
+   "name": "cream cheese",
+   "note": "cubed"
+  },
+  {
+   "qty": 1,
+   "unit": "cup",
+   "name": "heavy cream"
+  },
+  {
+   "qty": 0.5,
+   "unit": "cup",
+   "name": "grated Parmesan"
+  },
+  {
+   "qty": 2,
+   "unit": "tbsp",
+   "name": "fresh basil",
+   "plural": "fresh basil",
+   "note": "chopped (or 1 tsp dried)"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Season the chicken with the salt, pepper and Italian seasoning, place it in a 2\" deep half hotel pan, cover with foil and steam 25–30 minutes, until it reaches 165°F. Rest 5 minutes, then slice."
+  },
+  {
+   "title": "Meanwhile, put the pasta in a 2\" deep half hotel pan with 4 cups hot water and 1 tsp salt. Cover with foil and steam 15–18 minutes, stirring once, until tender. Drain."
+  },
+  {
+   "title": "In a 4\" deep half hotel pan, combine the butter and onion. Cover with foil and steam 10 minutes, until soft. Stir in the garlic and tomato paste and steam, uncovered, 2 minutes."
+  },
+  {
+   "title": "Whisk in the chicken broth, then add the sun-dried tomatoes and red pepper flakes. Cover and steam 10 minutes."
+  },
+  {
+   "title": "Whisk in the cream cheese until smooth. Stir in the chicken and Parmesan."
+  },
+  {
+   "title": "Stir in the heavy cream and steam, uncovered, 3–5 minutes, until hot and creamy."
+  },
+  {
+   "title": "Stir in the drained pasta and basil just before serving, so the pasta stays firm."
+  }
+ ],
+ "notesHeading": "Notes",
+ "notes": [
+  "Keep the pasta separate if holding for service, and add it to each bowl.",
+  "Steamer times vary by unit: check that the chicken reaches 165°F before serving."
+ ],
+ "credit": "Credit:",
+ "sourceLabel": "The Shakey Mutt original",
+ "sourceShort": "The Shakey Mutt original"
+}

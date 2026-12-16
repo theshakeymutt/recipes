@@ -890,5 +890,1389 @@
   "sourceShort": "Home with Hart (Facebook Reel)",
   "sourceUrl": "https://www.facebook.com/reel/1110287585153950/",
   "methodHeading": "Directions"
+ },
+ {
+  "title": "Beef Stroganoff Soup",
+  "slug": "beef-stroganoff-soup",
+  "category": "Soups",
+  "baseServings": 8,
+  "equipment": "steamer, 4\" deep half hotel pan",
+  "time": "about 1 hour 15 minutes",
+  "methodHeading": "Steamer method",
+  "ingredients": [
+   {
+    "qty": 2,
+    "unit": "lb",
+    "name": "ground beef",
+    "note": "80/20"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "salt",
+    "plural": "salt",
+    "note": "for the beef"
+   },
+   {
+    "qty": 0.5,
+    "unit": "tsp",
+    "name": "black pepper",
+    "plural": "black pepper",
+    "note": "for the beef"
+   },
+   {
+    "qty": 4,
+    "unit": "tbsp",
+    "name": "butter"
+   },
+   {
+    "qty": 1,
+    "unit": "",
+    "name": "medium onion",
+    "plural": "medium onions",
+    "note": "diced"
+   },
+   {
+    "qty": 8,
+    "unit": "oz",
+    "name": "mushrooms",
+    "note": "sliced (optional)"
+   },
+   {
+    "qty": 3,
+    "unit": "clove",
+    "name": "garlic",
+    "plural": "garlic",
+    "note": "minced"
+   },
+   {
+    "qty": 0.25,
+    "unit": "cup",
+    "name": "all-purpose flour"
+   },
+   {
+    "qty": 6,
+    "unit": "cup",
+    "name": "beef broth",
+    "note": "or water plus 2 tbsp beef bouillon"
+   },
+   {
+    "qty": 1,
+    "unit": "tbsp",
+    "name": "Worcestershire sauce"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "Dijon mustard"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "dried thyme",
+    "plural": "dried thyme"
+   },
+   {
+    "qty": 6,
+    "unit": "oz",
+    "name": "egg noodles"
+   },
+   {
+    "qty": 4,
+    "unit": "oz",
+    "name": "cream cheese",
+    "note": "cubed"
+   },
+   {
+    "qty": 1,
+    "unit": "cup",
+    "name": "heavy cream"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Salt and black pepper, to taste"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Spread the ground beef in a 2\" deep half hotel pan, breaking it into chunks, and season with the salt and pepper. Cover with foil and steam 20–25 minutes, until it reaches 160°F. Drain off the fat, then crumble the beef into small pieces."
+   },
+   {
+    "title": "Meanwhile, put the egg noodles in a 2\" deep perforated hotel pan set over a solid pan, or in a solid pan with water to cover by 1 inch. Steam 12–15 minutes, until tender, then drain."
+   },
+   {
+    "title": "In a 4\" deep half hotel pan, combine the butter, onion and mushrooms. Cover with foil and steam 12–15 minutes, until soft. Stir in the garlic and steam, uncovered, 2 minutes."
+   },
+   {
+    "title": "Sprinkle the flour over the vegetables and stir until no dry flour remains. Slowly whisk in the beef broth until smooth."
+   },
+   {
+    "title": "Stir in the Worcestershire, Dijon, thyme and crumbled beef. Cover and steam 15 minutes."
+   },
+   {
+    "title": "Whisk in the cream cheese until smooth."
+   },
+   {
+    "title": "Stir in the heavy cream and steam, uncovered, 5 minutes, until hot and creamy. Taste and adjust the salt and pepper."
+   },
+   {
+    "title": "Stir in the drained noodles just before serving."
+   }
+  ],
+  "notesHeading": "Notes",
+  "notes": [
+   "Mushrooms are optional but give the classic stroganoff flavor.",
+   "Steamer times vary by unit: check that the ground beef reaches 160°F before serving."
+  ],
+  "credit": "Credit:",
+  "sourceLabel": "The Shakey Mutt original",
+  "sourceShort": "The Shakey Mutt original"
+ },
+ {
+  "title": "Chicken Pot Pie Soup",
+  "slug": "chicken-pot-pie-soup",
+  "category": "Soups",
+  "baseServings": 8,
+  "equipment": "steamer, 4\" deep half hotel pan",
+  "time": "about 1 hour 20 minutes",
+  "methodHeading": "Steamer method",
+  "ingredients": [
+   {
+    "qty": 2,
+    "unit": "lb",
+    "name": "boneless, skinless chicken breasts"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "salt",
+    "plural": "salt",
+    "note": "for the chicken"
+   },
+   {
+    "qty": 0.5,
+    "unit": "tsp",
+    "name": "black pepper",
+    "plural": "black pepper",
+    "note": "for the chicken"
+   },
+   {
+    "qty": 4,
+    "unit": "tbsp",
+    "name": "butter"
+   },
+   {
+    "qty": 1,
+    "unit": "",
+    "name": "medium onion",
+    "plural": "medium onions",
+    "note": "diced"
+   },
+   {
+    "qty": 2,
+    "unit": "",
+    "name": "celery stalks",
+    "plural": "celery stalks",
+    "note": "diced"
+   },
+   {
+    "qty": 3,
+    "unit": "clove",
+    "name": "garlic",
+    "plural": "garlic",
+    "note": "minced"
+   },
+   {
+    "qty": 0.5,
+    "unit": "cup",
+    "name": "all-purpose flour"
+   },
+   {
+    "qty": 4,
+    "unit": "cup",
+    "name": "chicken broth",
+    "note": "or water plus 4 tsp chicken bouillon"
+   },
+   {
+    "qty": 2,
+    "unit": "cup",
+    "name": "whole milk"
+   },
+   {
+    "qty": 1,
+    "unit": "lb",
+    "name": "Yukon Gold potatoes",
+    "note": "peeled and cut in 1/2-inch dice"
+   },
+   {
+    "qty": 2,
+    "unit": "cup",
+    "name": "frozen peas and carrots"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "dried thyme",
+    "plural": "dried thyme"
+   },
+   {
+    "qty": 0.5,
+    "unit": "tsp",
+    "name": "poultry seasoning",
+    "plural": "poultry seasoning"
+   },
+   {
+    "qty": 0.5,
+    "unit": "cup",
+    "name": "heavy cream"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Salt and black pepper, to taste"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Season the chicken with the salt and pepper, place it in a 2\" deep half hotel pan, cover with foil and steam 25–30 minutes, until it reaches 165°F. Rest 5 minutes, then shred or chop."
+   },
+   {
+    "title": "In a 4\" deep half hotel pan, combine the butter, onion and celery. Cover with foil and steam 10 minutes, until softened. Stir in the garlic and steam, uncovered, 2 minutes."
+   },
+   {
+    "title": "Sprinkle the flour over the vegetables and stir until no dry flour remains."
+   },
+   {
+    "title": "Slowly whisk in the chicken broth, then the milk, until smooth."
+   },
+   {
+    "title": "Stir in the potatoes, thyme and poultry seasoning. Cover with foil and steam 25–30 minutes, stirring halfway, until the potatoes are tender and the soup has thickened."
+   },
+   {
+    "title": "Stir in the frozen peas and carrots and the chicken. Cover and steam 8–10 minutes, until heated through."
+   },
+   {
+    "title": "Stir in the heavy cream and steam, uncovered, 3–5 minutes, until hot. Taste and adjust the salt and pepper."
+   }
+  ],
+  "notesHeading": "Notes",
+  "notes": [
+   "Serve with biscuits, crackers or torn pieces of baked pie crust on top.",
+   "Steamer times vary by unit: check that the chicken reaches 165°F before serving."
+  ],
+  "credit": "Credit:",
+  "sourceLabel": "The Shakey Mutt original",
+  "sourceShort": "The Shakey Mutt original"
+ },
+ {
+  "title": "Creamy Beef and Potato Soup",
+  "slug": "creamy-beef-and-potato-soup",
+  "category": "Soups",
+  "baseServings": 8,
+  "equipment": "steamer, 4\" deep half hotel pan",
+  "time": "about 2 hours",
+  "methodHeading": "Steamer method",
+  "ingredients": [
+   {
+    "qty": 2,
+    "unit": "lb",
+    "name": "beef stew meat or chuck",
+    "note": "cut in 3/4-inch cubes"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "salt",
+    "plural": "salt"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "black pepper",
+    "plural": "black pepper"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "garlic powder",
+    "plural": "garlic powder"
+   },
+   {
+    "qty": 3,
+    "unit": "tbsp",
+    "name": "butter"
+   },
+   {
+    "qty": 1,
+    "unit": "",
+    "name": "medium onion",
+    "plural": "medium onions",
+    "note": "diced"
+   },
+   {
+    "qty": 2,
+    "unit": "",
+    "name": "carrots",
+    "plural": "carrots",
+    "note": "sliced"
+   },
+   {
+    "qty": 2,
+    "unit": "",
+    "name": "celery stalks",
+    "plural": "celery stalks",
+    "note": "sliced"
+   },
+   {
+    "qty": 3,
+    "unit": "clove",
+    "name": "garlic",
+    "plural": "garlic",
+    "note": "minced"
+   },
+   {
+    "qty": 6,
+    "unit": "cup",
+    "name": "beef broth",
+    "note": "or water plus 2 tbsp beef bouillon"
+   },
+   {
+    "qty": 2,
+    "unit": "lb",
+    "name": "Yukon Gold potatoes",
+    "note": "cut in 3/4-inch cubes"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "dried thyme",
+    "plural": "dried thyme"
+   },
+   {
+    "qty": 1,
+    "unit": "",
+    "name": "bay leaf",
+    "plural": "bay leaves",
+    "note": "optional"
+   },
+   {
+    "qty": 2,
+    "unit": "tbsp",
+    "name": "cornstarch"
+   },
+   {
+    "qty": 2,
+    "unit": "tbsp",
+    "name": "cold water"
+   },
+   {
+    "qty": 1,
+    "unit": "cup",
+    "name": "heavy cream"
+   },
+   {
+    "qty": 0.5,
+    "unit": "cup",
+    "name": "shredded cheddar",
+    "note": "for serving (optional)"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Toss the beef cubes with the salt, pepper and garlic powder and spread them in a 2\" deep half hotel pan. Cover tightly with foil and steam 60–75 minutes, until the beef is tender. Save the juices."
+   },
+   {
+    "title": "In a 4\" deep half hotel pan, combine the butter, onion, carrots and celery. Cover with foil and steam 12–15 minutes, until tender. Stir in the garlic and steam, uncovered, 2 minutes."
+   },
+   {
+    "title": "Add the beef broth, beef and its juices, potatoes, thyme and bay leaf. Cover with foil and steam 30–35 minutes, stirring halfway, until the potatoes are tender."
+   },
+   {
+    "title": "Remove and discard the bay leaf. Mash some of the potatoes against the side of the pan to thicken the soup."
+   },
+   {
+    "title": "Stir the cornstarch into the cold water to make a slurry. Whisk it in and steam, uncovered, 5 minutes, until slightly thickened."
+   },
+   {
+    "title": "Stir in the heavy cream and steam, uncovered, 3–5 minutes, until hot. Taste and adjust the seasoning."
+   }
+  ],
+  "notesHeading": "Notes",
+  "notes": [
+   "Steamer times vary by unit: stew meat should be tender enough to cut with a fork; give it more time if needed.",
+   "Top with cheddar and chopped parsley."
+  ],
+  "credit": "Credit:",
+  "sourceLabel": "The Shakey Mutt original",
+  "sourceShort": "The Shakey Mutt original"
+ },
+ {
+  "title": "Creamy Cheeseburger Soup",
+  "slug": "creamy-cheeseburger-soup",
+  "category": "Soups",
+  "baseServings": 8,
+  "equipment": "steamer, 4\" deep half hotel pan",
+  "time": "about 1 hour 20 minutes",
+  "methodHeading": "Steamer method",
+  "ingredients": [
+   {
+    "qty": 2,
+    "unit": "lb",
+    "name": "ground beef",
+    "note": "80/20"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "salt",
+    "plural": "salt",
+    "note": "for the beef"
+   },
+   {
+    "qty": 0.5,
+    "unit": "tsp",
+    "name": "black pepper",
+    "plural": "black pepper",
+    "note": "for the beef"
+   },
+   {
+    "qty": 4,
+    "unit": "tbsp",
+    "name": "butter"
+   },
+   {
+    "qty": 1,
+    "unit": "",
+    "name": "medium onion",
+    "plural": "medium onions",
+    "note": "diced"
+   },
+   {
+    "qty": 1,
+    "unit": "cup",
+    "name": "carrots",
+    "note": "diced"
+   },
+   {
+    "qty": 1,
+    "unit": "cup",
+    "name": "celery",
+    "note": "diced"
+   },
+   {
+    "qty": 3,
+    "unit": "clove",
+    "name": "garlic",
+    "plural": "garlic",
+    "note": "minced"
+   },
+   {
+    "qty": 0.33,
+    "unit": "cup",
+    "name": "all-purpose flour"
+   },
+   {
+    "qty": 5,
+    "unit": "cup",
+    "name": "beef broth",
+    "note": "or water plus 5 tsp beef bouillon"
+   },
+   {
+    "qty": 1.5,
+    "unit": "lb",
+    "name": "russet potatoes",
+    "note": "peeled and cut in 1/2-inch dice"
+   },
+   {
+    "qty": 1,
+    "unit": "tbsp",
+    "name": "tomato paste"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "Worcestershire sauce"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "dried mustard",
+    "note": "or 1 tbsp Dijon"
+   },
+   {
+    "qty": 8,
+    "unit": "oz",
+    "name": "cream cheese",
+    "note": "cubed"
+   },
+   {
+    "qty": 1,
+    "unit": "cup",
+    "name": "heavy cream"
+   },
+   {
+    "qty": 2,
+    "unit": "cup",
+    "name": "shredded cheddar cheese"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Salt and black pepper, to taste"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Spread the ground beef in a 2\" deep half hotel pan, breaking it into chunks, and season with the salt and pepper. Cover with foil and steam 20–25 minutes, until it reaches 160°F. Drain off the fat, then crumble the beef."
+   },
+   {
+    "title": "In a 4\" deep half hotel pan, combine the butter, onion, carrots and celery. Cover with foil and steam 12–15 minutes, until tender. Stir in the garlic and steam, uncovered, 2 minutes."
+   },
+   {
+    "title": "Sprinkle the flour over the vegetables and stir until no dry flour remains. Slowly whisk in the beef broth until smooth."
+   },
+   {
+    "title": "Stir in the potatoes, tomato paste, Worcestershire, dried mustard and crumbled beef. Cover with foil and steam 25–30 minutes, stirring halfway, until the potatoes are tender."
+   },
+   {
+    "title": "Whisk in the cream cheese until melted and smooth."
+   },
+   {
+    "title": "Stir in the heavy cream and steam, uncovered, 5 minutes, until hot."
+   },
+   {
+    "title": "Add the cheddar a handful at a time, stirring until melted. Taste and adjust the salt and pepper."
+   }
+  ],
+  "notesHeading": "Notes",
+  "notes": [
+   "Top with diced pickles, crumbled bacon or sliced green onions.",
+   "Steamer times vary by unit: check that the ground beef reaches 160°F before serving."
+  ],
+  "credit": "Credit:",
+  "sourceLabel": "The Shakey Mutt original",
+  "sourceShort": "The Shakey Mutt original"
+ },
+ {
+  "title": "Creamy Chicken and Wild Rice Soup",
+  "slug": "creamy-chicken-and-wild-rice-soup",
+  "category": "Soups",
+  "baseServings": 8,
+  "equipment": "steamer, 4\" deep half hotel pan",
+  "time": "about 1 hour 30 minutes",
+  "methodHeading": "Steamer method",
+  "ingredients": [
+   {
+    "qty": 2,
+    "unit": "lb",
+    "name": "boneless, skinless chicken breasts"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "salt",
+    "plural": "salt",
+    "note": "for the chicken"
+   },
+   {
+    "qty": 0.5,
+    "unit": "tsp",
+    "name": "black pepper",
+    "plural": "black pepper",
+    "note": "for the chicken"
+   },
+   {
+    "qty": 4,
+    "unit": "tbsp",
+    "name": "butter"
+   },
+   {
+    "qty": 1,
+    "unit": "",
+    "name": "medium onion",
+    "plural": "medium onions",
+    "note": "diced"
+   },
+   {
+    "qty": 1,
+    "unit": "cup",
+    "name": "carrots",
+    "note": "diced"
+   },
+   {
+    "qty": 1,
+    "unit": "cup",
+    "name": "celery",
+    "note": "diced"
+   },
+   {
+    "qty": 3,
+    "unit": "clove",
+    "name": "garlic",
+    "plural": "garlic",
+    "note": "minced"
+   },
+   {
+    "qty": 0.25,
+    "unit": "cup",
+    "name": "all-purpose flour"
+   },
+   {
+    "qty": 6,
+    "unit": "cup",
+    "name": "chicken broth",
+    "note": "or water plus 2 tbsp chicken bouillon"
+   },
+   {
+    "qty": 1,
+    "unit": "cup",
+    "name": "wild rice blend",
+    "note": "rinsed"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "dried thyme",
+    "plural": "dried thyme"
+   },
+   {
+    "qty": 0.5,
+    "unit": "tsp",
+    "name": "dried sage",
+    "plural": "dried sage"
+   },
+   {
+    "qty": 4,
+    "unit": "oz",
+    "name": "cream cheese",
+    "note": "cubed"
+   },
+   {
+    "qty": 1,
+    "unit": "cup",
+    "name": "heavy cream"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Salt and black pepper, to taste"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Season the chicken breasts with the salt and pepper and lay them in a 2\" deep half hotel pan. Cover with foil and steam 25–30 minutes, until the thickest part reaches 165°F. Let rest 5 minutes, then chop into bite-size pieces."
+   },
+   {
+    "title": "In a 4\" deep half hotel pan, combine the butter, onion, carrots and celery. Cover with foil and steam 15 minutes, until the vegetables are tender. Stir in the garlic and steam, uncovered, 2 minutes."
+   },
+   {
+    "title": "Sprinkle the flour over the vegetables and stir well to make a paste with the butter. Slowly whisk in the chicken broth until smooth."
+   },
+   {
+    "title": "Stir in the wild rice blend, thyme and sage. Cover with foil and steam 40–45 minutes, stirring halfway, until the rice is tender and split open."
+   },
+   {
+    "title": "Whisk in the cream cheese until melted and smooth, then stir in the chopped chicken."
+   },
+   {
+    "title": "Stir in the heavy cream and steam, uncovered, 5 minutes, until hot and creamy. Do not let it boil hard."
+   },
+   {
+    "title": "Taste and adjust the salt and pepper. If it is too thick, thin it with a splash of broth."
+   }
+  ],
+  "notesHeading": "Notes",
+  "notes": [
+   "Leftover cooked or rotisserie chicken works too: use about 4 cups chopped and add it with the cream cheese.",
+   "Steamer times vary by unit: check that the chicken reaches 165°F before serving."
+  ],
+  "credit": "Credit:",
+  "sourceLabel": "The Shakey Mutt original",
+  "sourceShort": "The Shakey Mutt original"
+ },
+ {
+  "title": "Creamy Chicken Enchilada Soup",
+  "slug": "creamy-chicken-enchilada-soup",
+  "category": "Soups",
+  "baseServings": 8,
+  "equipment": "steamer, 4\" deep half hotel pan",
+  "time": "about 1 hour 10 minutes",
+  "methodHeading": "Steamer method",
+  "ingredients": [
+   {
+    "qty": 2,
+    "unit": "lb",
+    "name": "boneless, skinless chicken breasts"
+   },
+   {
+    "qty": 1,
+    "unit": "tbsp",
+    "name": "chili powder"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "ground cumin"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "salt",
+    "plural": "salt"
+   },
+   {
+    "qty": 4,
+    "unit": "tbsp",
+    "name": "butter"
+   },
+   {
+    "qty": 1,
+    "unit": "",
+    "name": "medium onion",
+    "plural": "medium onions",
+    "note": "diced"
+   },
+   {
+    "qty": 1,
+    "unit": "",
+    "name": "red bell pepper",
+    "plural": "red bell peppers",
+    "note": "diced (optional)"
+   },
+   {
+    "qty": 3,
+    "unit": "clove",
+    "name": "garlic",
+    "plural": "garlic",
+    "note": "minced"
+   },
+   {
+    "qty": 2,
+    "unit": "tbsp",
+    "name": "tomato paste"
+   },
+   {
+    "qty": 4,
+    "unit": "cup",
+    "name": "chicken broth",
+    "note": "or water plus 4 tsp chicken bouillon"
+   },
+   {
+    "qty": 1,
+    "unit": "",
+    "name": "15 oz can tomato sauce"
+   },
+   {
+    "qty": 1,
+    "unit": "",
+    "name": "4 oz can diced green chiles"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "dried oregano",
+    "plural": "dried oregano"
+   },
+   {
+    "qty": 8,
+    "unit": "oz",
+    "name": "cream cheese",
+    "note": "cubed"
+   },
+   {
+    "qty": 1,
+    "unit": "cup",
+    "name": "heavy cream"
+   },
+   {
+    "qty": 1.5,
+    "unit": "cup",
+    "name": "shredded cheddar or Mexican cheese blend"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Salt, to taste"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Season the chicken with the chili powder, cumin and salt, place it in a 2\" deep half hotel pan, cover with foil and steam 25–30 minutes, until it reaches 165°F. Rest 5 minutes, then shred with two forks."
+   },
+   {
+    "title": "In a 4\" deep half hotel pan, combine the butter, onion and bell pepper. Cover with foil and steam 12 minutes, until soft. Stir in the garlic and tomato paste and steam, uncovered, 2 minutes."
+   },
+   {
+    "title": "Add the chicken broth, tomato sauce, green chiles and oregano and whisk until smooth. Cover and steam 15 minutes."
+   },
+   {
+    "title": "Whisk in the cream cheese until smooth, then stir in the shredded chicken."
+   },
+   {
+    "title": "Stir in the heavy cream and steam, uncovered, 5 minutes, until hot."
+   },
+   {
+    "title": "Add the shredded cheese a handful at a time, stirring until melted and smooth."
+   },
+   {
+    "title": "Taste and adjust the salt."
+   }
+  ],
+  "notesHeading": "Notes",
+  "notes": [
+   "Top with crushed tortilla chips, extra cheese or a dollop of sour cream.",
+   "Steamer times vary by unit: check that the chicken reaches 165°F before serving."
+  ],
+  "credit": "Credit:",
+  "sourceLabel": "The Shakey Mutt original",
+  "sourceShort": "The Shakey Mutt original"
+ },
+ {
+  "title": "Creamy Chicken Paprikash Soup",
+  "slug": "creamy-chicken-paprikash-soup",
+  "category": "Soups",
+  "baseServings": 6,
+  "equipment": "steamer, 4\" deep half hotel pan",
+  "time": "about 1 hour 10 minutes",
+  "methodHeading": "Steamer method",
+  "ingredients": [
+   {
+    "qty": 1.5,
+    "unit": "lb",
+    "name": "boneless, skinless chicken thighs",
+    "note": "boneless breasts also work"
+   },
+   {
+    "qty": 1,
+    "unit": "tbsp",
+    "name": "sweet paprika"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "salt",
+    "plural": "salt"
+   },
+   {
+    "qty": 0.5,
+    "unit": "tsp",
+    "name": "black pepper",
+    "plural": "black pepper"
+   },
+   {
+    "qty": 3,
+    "unit": "tbsp",
+    "name": "butter"
+   },
+   {
+    "qty": 1,
+    "unit": "",
+    "name": "medium onion",
+    "plural": "medium onions",
+    "note": "diced"
+   },
+   {
+    "qty": 1,
+    "unit": "",
+    "name": "red bell pepper",
+    "plural": "red bell peppers",
+    "note": "diced (optional)"
+   },
+   {
+    "qty": 3,
+    "unit": "clove",
+    "name": "garlic",
+    "plural": "garlic",
+    "note": "minced"
+   },
+   {
+    "qty": 2,
+    "unit": "tbsp",
+    "name": "tomato paste"
+   },
+   {
+    "qty": 2,
+    "unit": "tbsp",
+    "name": "sweet paprika",
+    "note": "for the soup"
+   },
+   {
+    "qty": 5,
+    "unit": "cup",
+    "name": "chicken broth",
+    "note": "or water plus 5 tsp chicken bouillon"
+   },
+   {
+    "qty": 6,
+    "unit": "oz",
+    "name": "wide egg noodles"
+   },
+   {
+    "qty": 8,
+    "unit": "oz",
+    "name": "cream cheese",
+    "note": "cubed"
+   },
+   {
+    "qty": 1,
+    "unit": "cup",
+    "name": "heavy cream"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Salt and pepper, to taste"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Season the chicken thighs with 1 tbsp paprika, salt and pepper, place them in a 2\" deep half hotel pan, cover with foil and steam 25–30 minutes, until they reach 165°F. Rest 5 minutes, then cut into bite-size pieces."
+   },
+   {
+    "title": "Meanwhile, put the egg noodles in a 2\" deep perforated hotel pan set over a solid pan, or in a solid pan with water to cover by 1 inch. Steam 12–15 minutes, until tender, then drain."
+   },
+   {
+    "title": "In a 4\" deep half hotel pan, combine the butter, onion and bell pepper. Cover with foil and steam 12 minutes, until soft. Stir in the garlic, tomato paste and the remaining 2 tbsp paprika and steam, uncovered, 2 minutes, until fragrant."
+   },
+   {
+    "title": "Whisk in the chicken broth until smooth. Cover and steam 12 minutes."
+   },
+   {
+    "title": "Whisk in the cream cheese until smooth, then stir in the chicken."
+   },
+   {
+    "title": "Stir in the heavy cream and steam, uncovered, 3–5 minutes, until hot and creamy. Taste and adjust the salt and pepper."
+   },
+   {
+    "title": "Stir in the drained noodles just before serving."
+   }
+  ],
+  "notesHeading": "Notes",
+  "notes": [
+   "Use sweet (not smoked or hot) paprika for the classic flavor.",
+   "Steamer times vary by unit: check that the chicken reaches 165°F before serving."
+  ],
+  "credit": "Credit:",
+  "sourceLabel": "The Shakey Mutt original",
+  "sourceShort": "The Shakey Mutt original"
+ },
+ {
+  "title": "Creamy Tomato Beef and Shells Soup",
+  "slug": "creamy-tomato-beef-and-shells-soup",
+  "category": "Soups",
+  "baseServings": 8,
+  "equipment": "steamer, 4\" deep half hotel pan",
+  "time": "about 1 hour 10 minutes",
+  "methodHeading": "Steamer method",
+  "ingredients": [
+   {
+    "qty": 2,
+    "unit": "lb",
+    "name": "ground beef",
+    "note": "80/20"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "salt",
+    "plural": "salt",
+    "note": "for the beef"
+   },
+   {
+    "qty": 0.5,
+    "unit": "tsp",
+    "name": "black pepper",
+    "plural": "black pepper",
+    "note": "for the beef"
+   },
+   {
+    "qty": 2,
+    "unit": "tbsp",
+    "name": "olive oil"
+   },
+   {
+    "qty": 1,
+    "unit": "",
+    "name": "medium onion",
+    "plural": "medium onions",
+    "note": "diced"
+   },
+   {
+    "qty": 4,
+    "unit": "clove",
+    "name": "garlic",
+    "plural": "garlic",
+    "note": "minced"
+   },
+   {
+    "qty": 3,
+    "unit": "tbsp",
+    "name": "tomato paste"
+   },
+   {
+    "qty": 2,
+    "unit": "",
+    "name": "15 oz cans tomato sauce",
+    "plural": "15 oz cans tomato sauce"
+   },
+   {
+    "qty": 4,
+    "unit": "cup",
+    "name": "beef broth",
+    "note": "or water plus 4 tsp beef bouillon"
+   },
+   {
+    "qty": 1,
+    "unit": "tbsp",
+    "name": "sugar",
+    "note": "optional"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "dried basil",
+    "plural": "dried basil"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "dried oregano",
+    "plural": "dried oregano"
+   },
+   {
+    "qty": 8,
+    "unit": "oz",
+    "name": "small pasta shells"
+   },
+   {
+    "qty": 8,
+    "unit": "oz",
+    "name": "cream cheese",
+    "note": "cubed"
+   },
+   {
+    "qty": 0.75,
+    "unit": "cup",
+    "name": "heavy cream"
+   },
+   {
+    "qty": 0.5,
+    "unit": "cup",
+    "name": "grated Parmesan"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Salt and black pepper, to taste"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Spread the ground beef in a 2\" deep half hotel pan, breaking it into chunks, and season with the salt and pepper. Cover with foil and steam 20–25 minutes, until it reaches 160°F. Drain off the fat, then crumble the beef."
+   },
+   {
+    "title": "Meanwhile, put the pasta shells in a 2\" deep half hotel pan with 6 cups hot water and 1 tsp salt. Cover with foil and steam 15–18 minutes, stirring once, until tender. Drain."
+   },
+   {
+    "title": "In a 4\" deep half hotel pan, combine the olive oil and onion. Cover with foil and steam 10 minutes, until soft. Stir in the garlic and tomato paste and steam, uncovered, 2 minutes."
+   },
+   {
+    "title": "Add the tomato sauce, beef broth, sugar, basil, oregano and crumbled beef and stir well. Cover and steam 20 minutes."
+   },
+   {
+    "title": "Whisk in the cream cheese until smooth."
+   },
+   {
+    "title": "Stir in the heavy cream and Parmesan and steam, uncovered, 5 minutes, until hot and creamy."
+   },
+   {
+    "title": "Stir in the drained shells just before serving. Taste and adjust the salt and pepper."
+   }
+  ],
+  "notesHeading": "Notes",
+  "notes": [
+   "Top with extra Parmesan.",
+   "Steamer times vary by unit: check that the ground beef reaches 160°F before serving."
+  ],
+  "credit": "Credit:",
+  "sourceLabel": "The Shakey Mutt original",
+  "sourceShort": "The Shakey Mutt original"
+ },
+ {
+  "title": "Creamy Tuscan Chicken Soup",
+  "slug": "creamy-tuscan-chicken-soup",
+  "category": "Soups",
+  "baseServings": 6,
+  "equipment": "steamer, 4\" deep half hotel pan",
+  "time": "about 1 hour 10 minutes",
+  "methodHeading": "Steamer method",
+  "ingredients": [
+   {
+    "qty": 1.5,
+    "unit": "lb",
+    "name": "boneless, skinless chicken breasts"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "salt",
+    "plural": "salt",
+    "note": "for the chicken"
+   },
+   {
+    "qty": 0.5,
+    "unit": "tsp",
+    "name": "black pepper",
+    "plural": "black pepper",
+    "note": "for the chicken"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "Italian seasoning",
+    "plural": "Italian seasoning",
+    "note": "for the chicken"
+   },
+   {
+    "qty": 2,
+    "unit": "tbsp",
+    "name": "olive oil"
+   },
+   {
+    "qty": 1,
+    "unit": "",
+    "name": "medium onion",
+    "plural": "medium onions",
+    "note": "diced"
+   },
+   {
+    "qty": 4,
+    "unit": "clove",
+    "name": "garlic",
+    "plural": "garlic",
+    "note": "minced"
+   },
+   {
+    "qty": 2,
+    "unit": "tbsp",
+    "name": "tomato paste"
+   },
+   {
+    "qty": 4,
+    "unit": "cup",
+    "name": "chicken broth",
+    "note": "or water plus 4 tsp chicken bouillon"
+   },
+   {
+    "qty": 8,
+    "unit": "oz",
+    "name": "cream cheese",
+    "note": "cubed"
+   },
+   {
+    "qty": 1,
+    "unit": "cup",
+    "name": "heavy cream"
+   },
+   {
+    "qty": 3,
+    "unit": "cup",
+    "name": "fresh spinach",
+    "note": "roughly chopped"
+   },
+   {
+    "qty": 0.5,
+    "unit": "cup",
+    "name": "sun-dried tomatoes in oil",
+    "note": "drained and chopped"
+   },
+   {
+    "qty": 0.5,
+    "unit": "cup",
+    "name": "grated Parmesan"
+   },
+   {
+    "qty": 0.5,
+    "unit": "tsp",
+    "name": "dried basil",
+    "plural": "dried basil"
+   },
+   {
+    "qty": 0.25,
+    "unit": "tsp",
+    "name": "red pepper flakes",
+    "plural": "red pepper flakes",
+    "note": "optional"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Salt and black pepper, to taste"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Toss the chicken with the olive oil, salt, pepper and Italian seasoning in a 2\" deep half hotel pan. Cover with foil and steam 25–30 minutes, until it reaches 165°F. Rest 5 minutes, then slice or chop. Save any juices in the pan."
+   },
+   {
+    "title": "In a 4\" deep half hotel pan, combine the onion and the reserved chicken juices. Cover with foil and steam 10 minutes, until soft. Stir in the garlic and tomato paste and steam, uncovered, 2 minutes."
+   },
+   {
+    "title": "Whisk in the chicken broth until the tomato paste is dissolved. Cover and steam 10 minutes."
+   },
+   {
+    "title": "Whisk in the cream cheese until smooth, then stir in the chicken, spinach, sun-dried tomatoes, Parmesan, basil and red pepper flakes."
+   },
+   {
+    "title": "Cover and steam 5 minutes, until the spinach wilts."
+   },
+   {
+    "title": "Stir in the heavy cream and steam, uncovered, 3–5 minutes, until hot and creamy. Taste and adjust the salt and pepper."
+   }
+  ],
+  "notesHeading": "Notes",
+  "notes": [
+   "Sun-dried tomatoes are the one extra purchase; jarred ones packed in oil work best.",
+   "Steamer times vary by unit: check that the chicken reaches 165°F before serving."
+  ],
+  "credit": "Credit:",
+  "sourceLabel": "The Shakey Mutt original",
+  "sourceShort": "The Shakey Mutt original"
+ },
+ {
+  "title": "Marry Me Chicken Soup",
+  "slug": "marry-me-chicken-soup",
+  "category": "Soups",
+  "baseServings": 6,
+  "equipment": "steamer, 4\" deep half hotel pan",
+  "time": "about 1 hour 10 minutes",
+  "methodHeading": "Steamer method",
+  "ingredients": [
+   {
+    "qty": 1.5,
+    "unit": "lb",
+    "name": "boneless, skinless chicken breasts"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "salt",
+    "plural": "salt"
+   },
+   {
+    "qty": 0.5,
+    "unit": "tsp",
+    "name": "black pepper",
+    "plural": "black pepper"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "Italian seasoning",
+    "plural": "Italian seasoning"
+   },
+   {
+    "qty": 2,
+    "unit": "tbsp",
+    "name": "butter"
+   },
+   {
+    "qty": 1,
+    "unit": "",
+    "name": "small onion",
+    "plural": "small onions",
+    "note": "diced"
+   },
+   {
+    "qty": 4,
+    "unit": "clove",
+    "name": "garlic",
+    "plural": "garlic",
+    "note": "minced"
+   },
+   {
+    "qty": 2,
+    "unit": "tbsp",
+    "name": "tomato paste"
+   },
+   {
+    "qty": 4,
+    "unit": "cup",
+    "name": "chicken broth",
+    "note": "or water plus 4 tsp chicken bouillon"
+   },
+   {
+    "qty": 0.5,
+    "unit": "cup",
+    "name": "sun-dried tomatoes in oil",
+    "note": "drained and chopped"
+   },
+   {
+    "qty": 0.5,
+    "unit": "tsp",
+    "name": "red pepper flakes",
+    "plural": "red pepper flakes"
+   },
+   {
+    "qty": 6,
+    "unit": "oz",
+    "name": "small pasta shells or ditalini"
+   },
+   {
+    "qty": 8,
+    "unit": "oz",
+    "name": "cream cheese",
+    "note": "cubed"
+   },
+   {
+    "qty": 1,
+    "unit": "cup",
+    "name": "heavy cream"
+   },
+   {
+    "qty": 0.5,
+    "unit": "cup",
+    "name": "grated Parmesan"
+   },
+   {
+    "qty": 2,
+    "unit": "tbsp",
+    "name": "fresh basil",
+    "plural": "fresh basil",
+    "note": "chopped (or 1 tsp dried)"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Season the chicken with the salt, pepper and Italian seasoning, place it in a 2\" deep half hotel pan, cover with foil and steam 25–30 minutes, until it reaches 165°F. Rest 5 minutes, then slice."
+   },
+   {
+    "title": "Meanwhile, put the pasta in a 2\" deep half hotel pan with 4 cups hot water and 1 tsp salt. Cover with foil and steam 15–18 minutes, stirring once, until tender. Drain."
+   },
+   {
+    "title": "In a 4\" deep half hotel pan, combine the butter and onion. Cover with foil and steam 10 minutes, until soft. Stir in the garlic and tomato paste and steam, uncovered, 2 minutes."
+   },
+   {
+    "title": "Whisk in the chicken broth, then add the sun-dried tomatoes and red pepper flakes. Cover and steam 10 minutes."
+   },
+   {
+    "title": "Whisk in the cream cheese until smooth. Stir in the chicken and Parmesan."
+   },
+   {
+    "title": "Stir in the heavy cream and steam, uncovered, 3–5 minutes, until hot and creamy."
+   },
+   {
+    "title": "Stir in the drained pasta and basil just before serving, so the pasta stays firm."
+   }
+  ],
+  "notesHeading": "Notes",
+  "notes": [
+   "Keep the pasta separate if holding for service, and add it to each bowl.",
+   "Steamer times vary by unit: check that the chicken reaches 165°F before serving."
+  ],
+  "credit": "Credit:",
+  "sourceLabel": "The Shakey Mutt original",
+  "sourceShort": "The Shakey Mutt original"
  }
 ]

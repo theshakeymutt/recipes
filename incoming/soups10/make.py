@@ -1,0 +1,296 @@
+import json
+CHK = "Steamer times vary by unit: check that the chicken reaches 165°F before serving."
+BEF = "Steamer times vary by unit: check that the ground beef reaches 160°F before serving."
+PAN = '4" deep half hotel pan'
+def ing(qty, unit, name, note=None, plural=None):
+    d = {"qty": qty, "unit": unit, "name": name}
+    if plural: d["plural"] = plural
+    if note: d["note"] = note
+    return d
+def soup(title, servings, ingredients, steps, notes, time, beef=False):
+    return {"title": title, "slug": None, "category": "Soups", "baseServings": servings,
+            "equipment": "compartment steamer, " + PAN, "time": time, "methodHeading": "Steamer method",
+            "ingredients": ingredients, "steps": [{"title": s} for s in steps],
+            "notesHeading": "Notes", "notes": notes + [BEF if beef else CHK],
+            "credit": "Credit:", "sourceLabel": "The Shakey Mutt original", "sourceShort": "The Shakey Mutt original"}
+
+R = []
+R.append(soup("Creamy Chicken and Wild Rice Soup", 8, [
+ ing(2,"lb","boneless, skinless chicken breasts"),
+ ing(1,"tsp","salt","for the chicken", plural="salt"),
+ ing(0.5,"tsp","black pepper","for the chicken", plural="black pepper"),
+ ing(4,"tbsp","butter"),
+ ing(1,"","medium onion","diced", plural="medium onions"),
+ ing(1,"cup","carrots","diced"),
+ ing(1,"cup","celery","diced"),
+ ing(3,"clove","garlic","minced", plural="garlic"),
+ ing(0.25,"cup","all-purpose flour"),
+ ing(6,"cup","chicken broth","or water plus 2 tbsp chicken bouillon"),
+ ing(1,"cup","wild rice blend","rinsed"),
+ ing(1,"tsp","dried thyme", plural="dried thyme"),
+ ing(0.5,"tsp","dried sage", plural="dried sage"),
+ ing(4,"oz","cream cheese","cubed"),
+ ing(1,"cup","heavy cream"),
+ ing(None,"","Salt and black pepper, to taste"),
+], [
+ "Season the chicken breasts with the salt and pepper and lay them in a 2\" deep half hotel pan. Cover with foil and steam 25–30 minutes, until the thickest part reaches 165°F. Let rest 5 minutes, then chop into bite-size pieces.",
+ "In a 4\" deep half hotel pan, combine the butter, onion, carrots and celery. Cover with foil and steam 15 minutes, until the vegetables are tender. Stir in the garlic and steam, uncovered, 2 minutes.",
+ "Sprinkle the flour over the vegetables and stir well to make a paste with the butter. Slowly whisk in the chicken broth until smooth.",
+ "Stir in the wild rice blend, thyme and sage. Cover with foil and steam 40–45 minutes, stirring halfway, until the rice is tender and split open.",
+ "Whisk in the cream cheese until melted and smooth, then stir in the chopped chicken.",
+ "Stir in the heavy cream and steam, uncovered, 5 minutes, until hot and creamy. Do not let it boil hard.",
+ "Taste and adjust the salt and pepper. If it is too thick, thin it with a splash of broth.",
+], ["Leftover cooked or rotisserie chicken works too: use about 4 cups chopped and add it with the cream cheese."], "about 1 hour 30 minutes"))
+
+R.append(soup("Chicken Pot Pie Soup", 8, [
+ ing(2,"lb","boneless, skinless chicken breasts"),
+ ing(1,"tsp","salt","for the chicken", plural="salt"),
+ ing(0.5,"tsp","black pepper","for the chicken", plural="black pepper"),
+ ing(4,"tbsp","butter"),
+ ing(1,"","medium onion","diced", plural="medium onions"),
+ ing(2,"","celery stalks","diced", plural="celery stalks"),
+ ing(3,"clove","garlic","minced", plural="garlic"),
+ ing(0.5,"cup","all-purpose flour"),
+ ing(4,"cup","chicken broth","or water plus 4 tsp chicken bouillon"),
+ ing(2,"cup","whole milk"),
+ ing(1,"lb","Yukon Gold potatoes","peeled and cut in 1/2-inch dice"),
+ ing(2,"cup","frozen peas and carrots"),
+ ing(1,"tsp","dried thyme", plural="dried thyme"),
+ ing(0.5,"tsp","poultry seasoning", plural="poultry seasoning"),
+ ing(0.5,"cup","heavy cream"),
+ ing(None,"","Salt and black pepper, to taste"),
+], [
+ "Season the chicken with the salt and pepper, place it in a 2\" deep half hotel pan, cover with foil and steam 25–30 minutes, until it reaches 165°F. Rest 5 minutes, then shred or chop.",
+ "In a 4\" deep half hotel pan, combine the butter, onion and celery. Cover with foil and steam 10 minutes, until softened. Stir in the garlic and steam, uncovered, 2 minutes.",
+ "Sprinkle the flour over the vegetables and stir until no dry flour remains.",
+ "Slowly whisk in the chicken broth, then the milk, until smooth.",
+ "Stir in the potatoes, thyme and poultry seasoning. Cover with foil and steam 25–30 minutes, stirring halfway, until the potatoes are tender and the soup has thickened.",
+ "Stir in the frozen peas and carrots and the chicken. Cover and steam 8–10 minutes, until heated through.",
+ "Stir in the heavy cream and steam, uncovered, 3–5 minutes, until hot. Taste and adjust the salt and pepper.",
+], ["Serve with biscuits, crackers or torn pieces of baked pie crust on top."], "about 1 hour 20 minutes"))
+
+R.append(soup("Creamy Tuscan Chicken Soup", 6, [
+ ing(1.5,"lb","boneless, skinless chicken breasts"),
+ ing(1,"tsp","salt","for the chicken", plural="salt"),
+ ing(0.5,"tsp","black pepper","for the chicken", plural="black pepper"),
+ ing(1,"tsp","Italian seasoning","for the chicken", plural="Italian seasoning"),
+ ing(2,"tbsp","olive oil"),
+ ing(1,"","medium onion","diced", plural="medium onions"),
+ ing(4,"clove","garlic","minced", plural="garlic"),
+ ing(2,"tbsp","tomato paste"),
+ ing(4,"cup","chicken broth","or water plus 4 tsp chicken bouillon"),
+ ing(8,"oz","cream cheese","cubed"),
+ ing(1,"cup","heavy cream"),
+ ing(3,"cup","fresh spinach","roughly chopped"),
+ ing(0.5,"cup","sun-dried tomatoes in oil","drained and chopped"),
+ ing(0.5,"cup","grated Parmesan"),
+ ing(0.5,"tsp","dried basil", plural="dried basil"),
+ ing(0.25,"tsp","red pepper flakes","optional", plural="red pepper flakes"),
+ ing(None,"","Salt and black pepper, to taste"),
+], [
+ "Toss the chicken with the olive oil, salt, pepper and Italian seasoning in a 2\" deep half hotel pan. Cover with foil and steam 25–30 minutes, until it reaches 165°F. Rest 5 minutes, then slice or chop. Save any juices in the pan.",
+ "In a 4\" deep half hotel pan, combine the onion and the reserved chicken juices. Cover with foil and steam 10 minutes, until soft. Stir in the garlic and tomato paste and steam, uncovered, 2 minutes.",
+ "Whisk in the chicken broth until the tomato paste is dissolved. Cover and steam 10 minutes.",
+ "Whisk in the cream cheese until smooth, then stir in the chicken, spinach, sun-dried tomatoes, Parmesan, basil and red pepper flakes.",
+ "Cover and steam 5 minutes, until the spinach wilts.",
+ "Stir in the heavy cream and steam, uncovered, 3–5 minutes, until hot and creamy. Taste and adjust the salt and pepper.",
+], ["Sun-dried tomatoes are the one extra purchase; jarred ones packed in oil work best."], "about 1 hour 10 minutes"))
+
+R.append(soup("Creamy Chicken Enchilada Soup", 8, [
+ ing(2,"lb","boneless, skinless chicken breasts"),
+ ing(1,"tbsp","chili powder"),
+ ing(1,"tsp","ground cumin"),
+ ing(1,"tsp","salt", plural="salt"),
+ ing(4,"tbsp","butter"),
+ ing(1,"","medium onion","diced", plural="medium onions"),
+ ing(1,"","red bell pepper","diced (optional)", plural="red bell peppers"),
+ ing(3,"clove","garlic","minced", plural="garlic"),
+ ing(2,"tbsp","tomato paste"),
+ ing(4,"cup","chicken broth","or water plus 4 tsp chicken bouillon"),
+ ing(1,"","15 oz can tomato sauce"),
+ ing(1,"","4 oz can diced green chiles"),
+ ing(1,"tsp","dried oregano", plural="dried oregano"),
+ ing(8,"oz","cream cheese","cubed"),
+ ing(1,"cup","heavy cream"),
+ ing(1.5,"cup","shredded cheddar or Mexican cheese blend"),
+ ing(None,"","Salt, to taste"),
+], [
+ "Season the chicken with the chili powder, cumin and salt, place it in a 2\" deep half hotel pan, cover with foil and steam 25–30 minutes, until it reaches 165°F. Rest 5 minutes, then shred with two forks.",
+ "In a 4\" deep half hotel pan, combine the butter, onion and bell pepper. Cover with foil and steam 12 minutes, until soft. Stir in the garlic and tomato paste and steam, uncovered, 2 minutes.",
+ "Add the chicken broth, tomato sauce, green chiles and oregano and whisk until smooth. Cover and steam 15 minutes.",
+ "Whisk in the cream cheese until smooth, then stir in the shredded chicken.",
+ "Stir in the heavy cream and steam, uncovered, 5 minutes, until hot.",
+ "Add the shredded cheese a handful at a time, stirring until melted and smooth.",
+ "Taste and adjust the salt.",
+], ["Top with crushed tortilla chips, extra cheese or a dollop of sour cream."], "about 1 hour 10 minutes"))
+
+R.append(soup("Marry Me Chicken Soup", 6, [
+ ing(1.5,"lb","boneless, skinless chicken breasts"),
+ ing(1,"tsp","salt", plural="salt"),
+ ing(0.5,"tsp","black pepper", plural="black pepper"),
+ ing(1,"tsp","Italian seasoning", plural="Italian seasoning"),
+ ing(2,"tbsp","butter"),
+ ing(1,"","small onion","diced", plural="small onions"),
+ ing(4,"clove","garlic","minced", plural="garlic"),
+ ing(2,"tbsp","tomato paste"),
+ ing(4,"cup","chicken broth","or water plus 4 tsp chicken bouillon"),
+ ing(0.5,"cup","sun-dried tomatoes in oil","drained and chopped"),
+ ing(0.5,"tsp","red pepper flakes", plural="red pepper flakes"),
+ ing(6,"oz","small pasta shells or ditalini"),
+ ing(8,"oz","cream cheese","cubed"),
+ ing(1,"cup","heavy cream"),
+ ing(0.5,"cup","grated Parmesan"),
+ ing(2,"tbsp","fresh basil","chopped (or 1 tsp dried)", plural="fresh basil"),
+], [
+ "Season the chicken with the salt, pepper and Italian seasoning, place it in a 2\" deep half hotel pan, cover with foil and steam 25–30 minutes, until it reaches 165°F. Rest 5 minutes, then slice.",
+ "Meanwhile, put the pasta in a 2\" deep half hotel pan with 4 cups hot water and 1 tsp salt. Cover with foil and steam 15–18 minutes, stirring once, until tender. Drain.",
+ "In a 4\" deep half hotel pan, combine the butter and onion. Cover with foil and steam 10 minutes, until soft. Stir in the garlic and tomato paste and steam, uncovered, 2 minutes.",
+ "Whisk in the chicken broth, then add the sun-dried tomatoes and red pepper flakes. Cover and steam 10 minutes.",
+ "Whisk in the cream cheese until smooth. Stir in the chicken and Parmesan.",
+ "Stir in the heavy cream and steam, uncovered, 3–5 minutes, until hot and creamy.",
+ "Stir in the drained pasta and basil just before serving, so the pasta stays firm.",
+], ["Keep the pasta separate if holding for service, and add it to each bowl."], "about 1 hour 10 minutes"))
+
+R.append(soup("Creamy Chicken Paprikash Soup", 6, [
+ ing(1.5,"lb","boneless, skinless chicken thighs","boneless breasts also work"),
+ ing(1,"tbsp","sweet paprika"),
+ ing(1,"tsp","salt", plural="salt"),
+ ing(0.5,"tsp","black pepper", plural="black pepper"),
+ ing(3,"tbsp","butter"),
+ ing(1,"","medium onion","diced", plural="medium onions"),
+ ing(1,"","red bell pepper","diced (optional)", plural="red bell peppers"),
+ ing(3,"clove","garlic","minced", plural="garlic"),
+ ing(2,"tbsp","tomato paste"),
+ ing(2,"tbsp","sweet paprika","for the soup"),
+ ing(5,"cup","chicken broth","or water plus 5 tsp chicken bouillon"),
+ ing(6,"oz","wide egg noodles"),
+ ing(8,"oz","cream cheese","cubed"),
+ ing(1,"cup","heavy cream"),
+ ing(None,"","Salt and pepper, to taste"),
+], [
+ "Season the chicken thighs with 1 tbsp paprika, salt and pepper, place them in a 2\" deep half hotel pan, cover with foil and steam 25–30 minutes, until they reach 165°F. Rest 5 minutes, then cut into bite-size pieces.",
+ "Meanwhile, put the egg noodles in a 2\" deep perforated hotel pan set over a solid pan, or in a solid pan with water to cover by 1 inch. Steam 12–15 minutes, until tender, then drain.",
+ "In a 4\" deep half hotel pan, combine the butter, onion and bell pepper. Cover with foil and steam 12 minutes, until soft. Stir in the garlic, tomato paste and the remaining 2 tbsp paprika and steam, uncovered, 2 minutes, until fragrant.",
+ "Whisk in the chicken broth until smooth. Cover and steam 12 minutes.",
+ "Whisk in the cream cheese until smooth, then stir in the chicken.",
+ "Stir in the heavy cream and steam, uncovered, 3–5 minutes, until hot and creamy. Taste and adjust the salt and pepper.",
+ "Stir in the drained noodles just before serving.",
+], ["Use sweet (not smoked or hot) paprika for the classic flavor."], "about 1 hour 10 minutes"))
+
+R.append(soup("Beef Stroganoff Soup", 8, [
+ ing(2,"lb","ground beef","80/20"),
+ ing(1,"tsp","salt","for the beef", plural="salt"),
+ ing(0.5,"tsp","black pepper","for the beef", plural="black pepper"),
+ ing(4,"tbsp","butter"),
+ ing(1,"","medium onion","diced", plural="medium onions"),
+ ing(8,"oz","mushrooms","sliced (optional)"),
+ ing(3,"clove","garlic","minced", plural="garlic"),
+ ing(0.25,"cup","all-purpose flour"),
+ ing(6,"cup","beef broth","or water plus 2 tbsp beef bouillon"),
+ ing(1,"tbsp","Worcestershire sauce"),
+ ing(1,"tsp","Dijon mustard"),
+ ing(1,"tsp","dried thyme", plural="dried thyme"),
+ ing(6,"oz","egg noodles"),
+ ing(4,"oz","cream cheese","cubed"),
+ ing(1,"cup","heavy cream"),
+ ing(None,"","Salt and black pepper, to taste"),
+], [
+ "Spread the ground beef in a 2\" deep half hotel pan, breaking it into chunks, and season with the salt and pepper. Cover with foil and steam 20–25 minutes, until it reaches 160°F. Drain off the fat, then crumble the beef into small pieces.",
+ "Meanwhile, put the egg noodles in a 2\" deep perforated hotel pan set over a solid pan, or in a solid pan with water to cover by 1 inch. Steam 12–15 minutes, until tender, then drain.",
+ "In a 4\" deep half hotel pan, combine the butter, onion and mushrooms. Cover with foil and steam 12–15 minutes, until soft. Stir in the garlic and steam, uncovered, 2 minutes.",
+ "Sprinkle the flour over the vegetables and stir until no dry flour remains. Slowly whisk in the beef broth until smooth.",
+ "Stir in the Worcestershire, Dijon, thyme and crumbled beef. Cover and steam 15 minutes.",
+ "Whisk in the cream cheese until smooth.",
+ "Stir in the heavy cream and steam, uncovered, 5 minutes, until hot and creamy. Taste and adjust the salt and pepper.",
+ "Stir in the drained noodles just before serving.",
+], ["Mushrooms are optional but give the classic stroganoff flavor."], "about 1 hour 15 minutes", beef=True))
+
+R.append(soup("Creamy Cheeseburger Soup", 8, [
+ ing(2,"lb","ground beef","80/20"),
+ ing(1,"tsp","salt","for the beef", plural="salt"),
+ ing(0.5,"tsp","black pepper","for the beef", plural="black pepper"),
+ ing(4,"tbsp","butter"),
+ ing(1,"","medium onion","diced", plural="medium onions"),
+ ing(1,"cup","carrots","diced"),
+ ing(1,"cup","celery","diced"),
+ ing(3,"clove","garlic","minced", plural="garlic"),
+ ing(0.33,"cup","all-purpose flour"),
+ ing(5,"cup","beef broth","or water plus 5 tsp beef bouillon"),
+ ing(1.5,"lb","russet potatoes","peeled and cut in 1/2-inch dice"),
+ ing(1,"tbsp","tomato paste"),
+ ing(1,"tsp","Worcestershire sauce"),
+ ing(1,"tsp","dried mustard","or 1 tbsp Dijon"),
+ ing(8,"oz","cream cheese","cubed"),
+ ing(1,"cup","heavy cream"),
+ ing(2,"cup","shredded cheddar cheese"),
+ ing(None,"","Salt and black pepper, to taste"),
+], [
+ "Spread the ground beef in a 2\" deep half hotel pan, breaking it into chunks, and season with the salt and pepper. Cover with foil and steam 20–25 minutes, until it reaches 160°F. Drain off the fat, then crumble the beef.",
+ "In a 4\" deep half hotel pan, combine the butter, onion, carrots and celery. Cover with foil and steam 12–15 minutes, until tender. Stir in the garlic and steam, uncovered, 2 minutes.",
+ "Sprinkle the flour over the vegetables and stir until no dry flour remains. Slowly whisk in the beef broth until smooth.",
+ "Stir in the potatoes, tomato paste, Worcestershire, dried mustard and crumbled beef. Cover with foil and steam 25–30 minutes, stirring halfway, until the potatoes are tender.",
+ "Whisk in the cream cheese until melted and smooth.",
+ "Stir in the heavy cream and steam, uncovered, 5 minutes, until hot.",
+ "Add the cheddar a handful at a time, stirring until melted. Taste and adjust the salt and pepper.",
+], ["Top with diced pickles, crumbled bacon or sliced green onions."], "about 1 hour 20 minutes", beef=True))
+
+R.append(soup("Creamy Beef and Potato Soup", 8, [
+ ing(2,"lb","beef stew meat or chuck","cut in 3/4-inch cubes"),
+ ing(1,"tsp","salt", plural="salt"),
+ ing(1,"tsp","black pepper", plural="black pepper"),
+ ing(1,"tsp","garlic powder", plural="garlic powder"),
+ ing(3,"tbsp","butter"),
+ ing(1,"","medium onion","diced", plural="medium onions"),
+ ing(2,"","carrots","sliced", plural="carrots"),
+ ing(2,"","celery stalks","sliced", plural="celery stalks"),
+ ing(3,"clove","garlic","minced", plural="garlic"),
+ ing(6,"cup","beef broth","or water plus 2 tbsp beef bouillon"),
+ ing(2,"lb","Yukon Gold potatoes","cut in 3/4-inch cubes"),
+ ing(1,"tsp","dried thyme", plural="dried thyme"),
+ ing(1,"","bay leaf","optional", plural="bay leaves"),
+ ing(2,"tbsp","cornstarch"),
+ ing(2,"tbsp","cold water"),
+ ing(1,"cup","heavy cream"),
+ ing(0.5,"cup","shredded cheddar","for serving (optional)"),
+], [
+ "Toss the beef cubes with the salt, pepper and garlic powder and spread them in a 2\" deep half hotel pan. Cover tightly with foil and steam 60–75 minutes, until the beef is tender. Save the juices.",
+ "In a 4\" deep half hotel pan, combine the butter, onion, carrots and celery. Cover with foil and steam 12–15 minutes, until tender. Stir in the garlic and steam, uncovered, 2 minutes.",
+ "Add the beef broth, beef and its juices, potatoes, thyme and bay leaf. Cover with foil and steam 30–35 minutes, stirring halfway, until the potatoes are tender.",
+ "Remove and discard the bay leaf. Mash some of the potatoes against the side of the pan to thicken the soup.",
+ "Stir the cornstarch into the cold water to make a slurry. Whisk it in and steam, uncovered, 5 minutes, until slightly thickened.",
+ "Stir in the heavy cream and steam, uncovered, 3–5 minutes, until hot. Taste and adjust the seasoning.",
+], ["Steamer times vary by unit: stew meat should be tender enough to cut with a fork; give it more time if needed.", "Top with cheddar and chopped parsley."], "about 2 hours"))
+
+R.append(soup("Creamy Tomato Beef and Shells Soup", 8, [
+ ing(2,"lb","ground beef","80/20"),
+ ing(1,"tsp","salt","for the beef", plural="salt"),
+ ing(0.5,"tsp","black pepper","for the beef", plural="black pepper"),
+ ing(2,"tbsp","olive oil"),
+ ing(1,"","medium onion","diced", plural="medium onions"),
+ ing(4,"clove","garlic","minced", plural="garlic"),
+ ing(3,"tbsp","tomato paste"),
+ ing(2,"","15 oz cans tomato sauce", plural="15 oz cans tomato sauce"),
+ ing(4,"cup","beef broth","or water plus 4 tsp beef bouillon"),
+ ing(1,"tbsp","sugar","optional"),
+ ing(1,"tsp","dried basil", plural="dried basil"),
+ ing(1,"tsp","dried oregano", plural="dried oregano"),
+ ing(8,"oz","small pasta shells"),
+ ing(8,"oz","cream cheese","cubed"),
+ ing(0.75,"cup","heavy cream"),
+ ing(0.5,"cup","grated Parmesan"),
+ ing(None,"","Salt and black pepper, to taste"),
+], [
+ "Spread the ground beef in a 2\" deep half hotel pan, breaking it into chunks, and season with the salt and pepper. Cover with foil and steam 20–25 minutes, until it reaches 160°F. Drain off the fat, then crumble the beef.",
+ "Meanwhile, put the pasta shells in a 2\" deep half hotel pan with 6 cups hot water and 1 tsp salt. Cover with foil and steam 15–18 minutes, stirring once, until tender. Drain.",
+ "In a 4\" deep half hotel pan, combine the olive oil and onion. Cover with foil and steam 10 minutes, until soft. Stir in the garlic and tomato paste and steam, uncovered, 2 minutes.",
+ "Add the tomato sauce, beef broth, sugar, basil, oregano and crumbled beef and stir well. Cover and steam 20 minutes.",
+ "Whisk in the cream cheese until smooth.",
+ "Stir in the heavy cream and Parmesan and steam, uncovered, 5 minutes, until hot and creamy.",
+ "Stir in the drained shells just before serving. Taste and adjust the salt and pepper.",
+], ["Top with extra Parmesan."], "about 1 hour 10 minutes", beef=True))
+
+import re
+for r in R:
+    r["slug"] = re.sub(r"[^a-z0-9]+", "-", r["title"].lower().replace("'", "")).strip("-")
+    json.dump(r, open(r["slug"] + ".json", "w"), indent=1, ensure_ascii=False)
+    print(r["slug"], r["baseServings"], len(r["ingredients"]), len(r["steps"]))

@@ -1,0 +1,142 @@
+{
+ "title": "Creamy Beef and Potato Soup",
+ "slug": "creamy-beef-and-potato-soup",
+ "category": "Soups",
+ "baseServings": 8,
+ "equipment": "steamer, 4\" deep half hotel pan",
+ "time": "about 2 hours",
+ "methodHeading": "Steamer method",
+ "ingredients": [
+  {
+   "qty": 2,
+   "unit": "lb",
+   "name": "beef stew meat or chuck",
+   "note": "cut in 3/4-inch cubes"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "salt",
+   "plural": "salt"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "black pepper",
+   "plural": "black pepper"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "garlic powder",
+   "plural": "garlic powder"
+  },
+  {
+   "qty": 3,
+   "unit": "tbsp",
+   "name": "butter"
+  },
+  {
+   "qty": 1,
+   "unit": "",
+   "name": "medium onion",
+   "plural": "medium onions",
+   "note": "diced"
+  },
+  {
+   "qty": 2,
+   "unit": "",
+   "name": "carrots",
+   "plural": "carrots",
+   "note": "sliced"
+  },
+  {
+   "qty": 2,
+   "unit": "",
+   "name": "celery stalks",
+   "plural": "celery stalks",
+   "note": "sliced"
+  },
+  {
+   "qty": 3,
+   "unit": "clove",
+   "name": "garlic",
+   "plural": "garlic",
+   "note": "minced"
+  },
+  {
+   "qty": 6,
+   "unit": "cup",
+   "name": "beef broth",
+   "note": "or water plus 2 tbsp beef bouillon"
+  },
+  {
+   "qty": 2,
+   "unit": "lb",
+   "name": "Yukon Gold potatoes",
+   "note": "cut in 3/4-inch cubes"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "dried thyme",
+   "plural": "dried thyme"
+  },
+  {
+   "qty": 1,
+   "unit": "",
+   "name": "bay leaf",
+   "plural": "bay leaves",
+   "note": "optional"
+  },
+  {
+   "qty": 2,
+   "unit": "tbsp",
+   "name": "cornstarch"
+  },
+  {
+   "qty": 2,
+   "unit": "tbsp",
+   "name": "cold water"
+  },
+  {
+   "qty": 1,
+   "unit": "cup",
+   "name": "heavy cream"
+  },
+  {
+   "qty": 0.5,
+   "unit": "cup",
+   "name": "shredded cheddar",
+   "note": "for serving (optional)"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Toss the beef cubes with the salt, pepper and garlic powder and spread them in a 2\" deep half hotel pan. Cover tightly with foil and steam 60–75 minutes, until the beef is tender. Save the juices."
+  },
+  {
+   "title": "In a 4\" deep half hotel pan, combine the butter, onion, carrots and celery. Cover with foil and steam 12–15 minutes, until tender. Stir in the garlic and steam, uncovered, 2 minutes."
+  },
+  {
+   "title": "Add the beef broth, beef and its juices, potatoes, thyme and bay leaf. Cover with foil and steam 30–35 minutes, stirring halfway, until the potatoes are tender."
+  },
+  {
+   "title": "Remove and discard the bay leaf. Mash some of the potatoes against the side of the pan to thicken the soup."
+  },
+  {
+   "title": "Stir the cornstarch into the cold water to make a slurry. Whisk it in and steam, uncovered, 5 minutes, until slightly thickened."
+  },
+  {
+   "title": "Stir in the heavy cream and steam, uncovered, 3–5 minutes, until hot. Taste and adjust the seasoning."
+  }
+ ],
+ "notesHeading": "Notes",
+ "notes": [
+  "Steamer times vary by unit: stew meat should be tender enough to cut with a fork; give it more time if needed.",
+  "Top with cheddar and chopped parsley."
+ ],
+ "credit": "Credit:",
+ "sourceLabel": "The Shakey Mutt original",
+ "sourceShort": "The Shakey Mutt original"
+}

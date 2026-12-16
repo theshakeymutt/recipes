@@ -1,0 +1,142 @@
+{
+ "title": "Creamy Tomato Beef and Shells Soup",
+ "slug": "creamy-tomato-beef-and-shells-soup",
+ "category": "Soups",
+ "baseServings": 8,
+ "equipment": "steamer, 4\" deep half hotel pan",
+ "time": "about 1 hour 10 minutes",
+ "methodHeading": "Steamer method",
+ "ingredients": [
+  {
+   "qty": 2,
+   "unit": "lb",
+   "name": "ground beef",
+   "note": "80/20"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "salt",
+   "plural": "salt",
+   "note": "for the beef"
+  },
+  {
+   "qty": 0.5,
+   "unit": "tsp",
+   "name": "black pepper",
+   "plural": "black pepper",
+   "note": "for the beef"
+  },
+  {
+   "qty": 2,
+   "unit": "tbsp",
+   "name": "olive oil"
+  },
+  {
+   "qty": 1,
+   "unit": "",
+   "name": "medium onion",
+   "plural": "medium onions",
+   "note": "diced"
+  },
+  {
+   "qty": 4,
+   "unit": "clove",
+   "name": "garlic",
+   "plural": "garlic",
+   "note": "minced"
+  },
+  {
+   "qty": 3,
+   "unit": "tbsp",
+   "name": "tomato paste"
+  },
+  {
+   "qty": 2,
+   "unit": "",
+   "name": "15 oz cans tomato sauce",
+   "plural": "15 oz cans tomato sauce"
+  },
+  {
+   "qty": 4,
+   "unit": "cup",
+   "name": "beef broth",
+   "note": "or water plus 4 tsp beef bouillon"
+  },
+  {
+   "qty": 1,
+   "unit": "tbsp",
+   "name": "sugar",
+   "note": "optional"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "dried basil",
+   "plural": "dried basil"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "dried oregano",
+   "plural": "dried oregano"
+  },
+  {
+   "qty": 8,
+   "unit": "oz",
+   "name": "small pasta shells"
+  },
+  {
+   "qty": 8,
+   "unit": "oz",
+   "name": "cream cheese",
+   "note": "cubed"
+  },
+  {
+   "qty": 0.75,
+   "unit": "cup",
+   "name": "heavy cream"
+  },
+  {
+   "qty": 0.5,
+   "unit": "cup",
+   "name": "grated Parmesan"
+  },
+  {
+   "qty": null,
+   "unit": "",
+   "name": "Salt and black pepper, to taste"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Spread the ground beef in a 2\" deep half hotel pan, breaking it into chunks, and season with the salt and pepper. Cover with foil and steam 20–25 minutes, until it reaches 160°F. Drain off the fat, then crumble the beef."
+  },
+  {
+   "title": "Meanwhile, put the pasta shells in a 2\" deep half hotel pan with 6 cups hot water and 1 tsp salt. Cover with foil and steam 15–18 minutes, stirring once, until tender. Drain."
+  },
+  {
+   "title": "In a 4\" deep half hotel pan, combine the olive oil and onion. Cover with foil and steam 10 minutes, until soft. Stir in the garlic and tomato paste and steam, uncovered, 2 minutes."
+  },
+  {
+   "title": "Add the tomato sauce, beef broth, sugar, basil, oregano and crumbled beef and stir well. Cover and steam 20 minutes."
+  },
+  {
+   "title": "Whisk in the cream cheese until smooth."
+  },
+  {
+   "title": "Stir in the heavy cream and Parmesan and steam, uncovered, 5 minutes, until hot and creamy."
+  },
+  {
+   "title": "Stir in the drained shells just before serving. Taste and adjust the salt and pepper."
+  }
+ ],
+ "notesHeading": "Notes",
+ "notes": [
+  "Top with extra Parmesan.",
+  "Steamer times vary by unit: check that the ground beef reaches 160°F before serving."
+ ],
+ "credit": "Credit:",
+ "sourceLabel": "The Shakey Mutt original",
+ "sourceShort": "The Shakey Mutt original"
+}
