@@ -11,6 +11,10 @@ recipe = json.load(open(sys.argv[1])); url = sys.argv[2]; out = sys.argv[3]
 FR = {0: "", 1: "1/8", 2: "1/4", 3: "3/8", 4: "1/2", 5: "5/8", 6: "3/4", 7: "7/8"}
 PL = {"cup": "cups", "lb": "lbs", "clove": "cloves"}
 def fmt(q):
+    e8, t3 = round(q * 8) / 8, round(q * 3) / 3
+    if abs(q - t3) < abs(q - e8) - 1e-9:
+        w, r = divmod(round(q * 3), 3)
+        return (str(w) if w else "") + (" " if w and r else "") + (str(r) + "/3" if r else "")
     w, r = divmod(round(q * 8), 8)
     return (str(w) if w else "") + (" " if w and r else "") + FR[r]
 def line(i):

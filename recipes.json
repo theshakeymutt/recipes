@@ -429,5 +429,118 @@
    }
   ],
   "slug": "tomato-bisque"
+ },
+ {
+  "title": "Creamy One-Pot Pasta Fagioli",
+  "category": "Soups",
+  "baseServings": 8,
+  "ingredients": [
+   {
+    "qty": 1,
+    "unit": "",
+    "name": "yellow onion",
+    "plural": "yellow onions",
+    "note": "diced"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "granulated garlic"
+   },
+   {
+    "qty": 2,
+    "unit": "tbsp",
+    "name": "olive oil"
+   },
+   {
+    "qty": 1,
+    "unit": "lb",
+    "name": "ground beef"
+   },
+   {
+    "qty": 32,
+    "unit": "oz",
+    "name": "beef bone broth",
+    "note": "1 box"
+   },
+   {
+    "qty": 24,
+    "unit": "oz",
+    "name": "marinara sauce",
+    "note": "1 jar"
+   },
+   {
+    "qty": 1,
+    "unit": "",
+    "name": "14.5 oz can diced tomatoes",
+    "plural": "14.5 oz cans diced tomatoes"
+   },
+   {
+    "qty": 2,
+    "unit": "",
+    "name": "(15.5 oz) can cannellini beans",
+    "plural": "(15.5 oz) cans cannellini beans",
+    "note": "drained and rinsed"
+   },
+   {
+    "qty": 1,
+    "unit": "",
+    "name": "large carrot",
+    "plural": "large carrots",
+    "note": "shredded"
+   },
+   {
+    "qty": 1,
+    "unit": "lb",
+    "name": "ditalini pasta",
+    "note": "1 box"
+   },
+   {
+    "qty": 0.6666667,
+    "unit": "cup",
+    "name": "ricotta cheese"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Sage, thyme, oregano, basil, and garlic salt, to taste"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Shredded mozzarella, for serving"
+   }
+  ],
+  "steps": [
+   {
+    "title": "In a large pot, sauté the onion and garlic in olive oil until fragrant."
+   },
+   {
+    "title": "Add the beef, crumble, and brown it."
+   },
+   {
+    "title": "Add the broth, marinara, diced tomatoes, and beans."
+   },
+   {
+    "title": "Season with sage, thyme, oregano, basil, and garlic salt, and bring to a boil."
+   },
+   {
+    "title": "Meanwhile, shred the carrot."
+   },
+   {
+    "title": "Add the ditalini and stir often, scraping the bottom; add a splash of broth or water if it gets too thick."
+   },
+   {
+    "title": "When the pasta is al dente, take the pot off the heat and stir in the ricotta and carrot."
+   },
+   {
+    "title": "Serve topped with shredded mozzarella."
+   }
+  ],
+  "credit": "Credit:",
+  "sourceLabel": "Presley Wilson (Facebook Reel)",
+  "sourceShort": "Presley Wilson (Facebook Reel)",
+  "sourceUrl": "https://www.facebook.com/reel/2426697331200594/",
+  "slug": "creamy-one-pot-pasta-fagioli"
  }
 ]

@@ -4,10 +4,15 @@
   var FR = ["", "1/8", "1/4", "3/8", "1/2", "5/8", "3/4", "7/8"];
 
   function frac(v, perUnit) {
+    // measured amounts: use thirds when they are closer than eighths (e.g. 2/3 cup stays 2/3, not 5/8)
+    if (perUnit === 8) {
+      var e8 = Math.round(v * 8) / 8, t3 = Math.round(v * 3) / 3;
+      if (Math.abs(v - t3) < Math.abs(v - e8) - 1e-9) perUnit = 3;
+    }
     var parts = Math.round(v * perUnit);
     var whole = Math.floor(parts / perUnit);
     var rem = parts - whole * perUnit;
-    var f = rem === 0 ? "" : perUnit === 8 ? FR[rem] : "1/2";
+    var f = rem === 0 ? "" : perUnit === 8 ? FR[rem] : perUnit === 3 ? rem + "/3" : "1/2";
     if (whole === 0 && f === "") return "a pinch";
     if (whole === 0) return f;
     return f ? whole + " " + f : String(whole);
