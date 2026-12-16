@@ -1,0 +1,210 @@
+{
+ "title": "White Lasagna Soup",
+ "slug": "white-lasagna-soup",
+ "baseServings": 6,
+ "ingredients": [
+  {
+   "qty": 3,
+   "unit": "tbsp",
+   "name": "butter",
+   "note": "for the soup base"
+  },
+  {
+   "qty": 0.5,
+   "unit": "cup",
+   "name": "carrots",
+   "note": "diced"
+  },
+  {
+   "qty": 0.5,
+   "unit": "cup",
+   "name": "celery",
+   "note": "diced"
+  },
+  {
+   "qty": 0.5,
+   "unit": "cup",
+   "name": "onion",
+   "note": "diced"
+  },
+  {
+   "qty": 4,
+   "unit": "clove",
+   "name": "garlic",
+   "plural": "garlic",
+   "note": "minced"
+  },
+  {
+   "qty": 0.25,
+   "unit": "cup",
+   "name": "flour"
+  },
+  {
+   "qty": 32,
+   "unit": "oz",
+   "name": "chicken broth"
+  },
+  {
+   "qty": 2,
+   "unit": "cup",
+   "name": "heavy cream"
+  },
+  {
+   "qty": 2,
+   "unit": "tsp",
+   "name": "Italian seasoning",
+   "plural": "Italian seasoning"
+  },
+  {
+   "qty": 0.5,
+   "unit": "tsp",
+   "name": "salt",
+   "plural": "salt",
+   "note": "adjusted to taste"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "black pepper",
+   "plural": "black pepper"
+  },
+  {
+   "qty": 0.5,
+   "unit": "tsp",
+   "name": "nutmeg",
+   "plural": "nutmeg"
+  },
+  {
+   "qty": 0.5,
+   "unit": "tsp",
+   "name": "cayenne pepper",
+   "plural": "cayenne pepper"
+  },
+  {
+   "qty": 8.5,
+   "unit": "oz",
+   "name": "lasagna noodles",
+   "plural": "lasagna noodles",
+   "note": "8–9 oz, broken into pieces (Mafaldine noodles work too)"
+  },
+  {
+   "qty": 1,
+   "unit": "cup",
+   "name": "spinach",
+   "plural": "spinach",
+   "note": "packed, chopped"
+  },
+  {
+   "qty": 2,
+   "unit": "tbsp",
+   "name": "fresh parsley",
+   "plural": "fresh parsley",
+   "note": "finely chopped"
+  },
+  {
+   "qty": 0.5,
+   "unit": "cup",
+   "name": "freshly grated Parmesan",
+   "plural": "freshly grated Parmesan"
+  },
+  {
+   "qty": 0.5,
+   "unit": "cup",
+   "name": "shredded mozzarella",
+   "plural": "shredded mozzarella"
+  },
+  {
+   "qty": 1.5,
+   "unit": "tbsp",
+   "name": "olive oil",
+   "note": "for the chicken"
+  },
+  {
+   "qty": 1,
+   "unit": "lb",
+   "name": "chicken breast",
+   "plural": "chicken breast"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "Italian seasoning",
+   "plural": "Italian seasoning",
+   "note": "for the chicken"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "smoked paprika",
+   "plural": "smoked paprika",
+   "note": "for the chicken"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "garlic powder",
+   "plural": "garlic powder",
+   "note": "for the chicken"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "salt",
+   "plural": "salt",
+   "note": "for the chicken"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "black pepper",
+   "plural": "black pepper",
+   "note": "for the chicken"
+  },
+  {
+   "qty": null,
+   "unit": "",
+   "name": "Optional garnish: ricotta cheese, extra Parmesan and fresh parsley"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Coat the chicken with the olive oil and seasonings (Italian seasoning, smoked paprika, garlic powder, salt and black pepper)."
+  },
+  {
+   "title": "Heat a large pot over medium-high heat and sear the chicken for 5–6 minutes per side. Remove from the pot, set aside to rest, then chop into bite-sized pieces."
+  },
+  {
+   "title": "Reduce the heat to medium and melt the butter in the same pot."
+  },
+  {
+   "title": "Add the carrots, celery, and onion and sauté for 5 minutes, until softened. Stir in the garlic and cook for another 30 seconds."
+  },
+  {
+   "title": "Sprinkle in the flour and stir for 1–2 minutes. Slowly pour in the chicken broth, stirring constantly until smooth and scraping up the browned bits from the bottom of the pot."
+  },
+  {
+   "title": "Add in the heavy cream and the Italian seasoning, salt, black pepper, cayenne and nutmeg. Bring to a gentle simmer."
+  },
+  {
+   "title": "Add the broken noodles and simmer for about 10 minutes, or until the pasta is tender. Stir frequently to keep the pasta from sticking to the bottom."
+  },
+  {
+   "title": "Stir in the chopped chicken, spinach and parsley and cook until the spinach wilts."
+  },
+  {
+   "title": "Turn off the heat and stir in the Parmesan and mozzarella until melted."
+  },
+  {
+   "title": "Taste and adjust the seasonings as needed. If the soup becomes too thick, add a splash of broth. Serve with a dollop of ricotta (mix it with extra parsley and a little Parmesan)."
+  },
+  {
+   "title": "Garnish the soup with extra Parmesan and fresh parsley and enjoy!"
+  }
+ ],
+ "category": "Soups",
+ "credit": "Credit:",
+ "sourceLabel": "Home with Hart (Facebook Reel)",
+ "sourceShort": "Home with Hart (Facebook Reel)",
+ "sourceUrl": "https://www.facebook.com/reel/1110287585153950/",
+ "methodHeading": "Directions"
+}

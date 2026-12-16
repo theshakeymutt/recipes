@@ -1,0 +1,138 @@
+{
+ "title": "Creamy Chicken Noodle Soup",
+ "slug": "creamy-chicken-noodle-soup",
+ "baseServings": 6,
+ "ingredients": [
+  {
+   "qty": 4,
+   "unit": "tbsp",
+   "name": "butter"
+  },
+  {
+   "qty": 1,
+   "unit": "",
+   "name": "small yellow onion",
+   "plural": "small yellow onions",
+   "note": "diced"
+  },
+  {
+   "qty": 2,
+   "unit": "",
+   "name": "carrot",
+   "plural": "carrots",
+   "note": "peeled and sliced"
+  },
+  {
+   "qty": 3,
+   "unit": "",
+   "name": "celery stalk",
+   "plural": "celery stalks",
+   "note": "sliced"
+  },
+  {
+   "qty": 3,
+   "unit": "clove",
+   "name": "garlic",
+   "plural": "garlic",
+   "note": "minced"
+  },
+  {
+   "qty": 1,
+   "unit": "tsp",
+   "name": "dried thyme",
+   "plural": "dried thyme"
+  },
+  {
+   "qty": 1,
+   "unit": "tbsp",
+   "name": "Kinder's Browned Butter Roasted Garlic seasoning",
+   "plural": "Kinder's Browned Butter Roasted Garlic seasoning"
+  },
+  {
+   "qty": 0.25,
+   "unit": "cup",
+   "name": "all-purpose flour"
+  },
+  {
+   "qty": 6,
+   "unit": "cup",
+   "name": "chicken broth"
+  },
+  {
+   "qty": 2,
+   "unit": "",
+   "name": "boneless, skinless chicken breast",
+   "plural": "boneless, skinless chicken breasts"
+  },
+  {
+   "qty": 2,
+   "unit": "tsp",
+   "name": "chicken bouillon seasoning",
+   "plural": "chicken bouillon seasoning"
+  },
+  {
+   "qty": null,
+   "unit": "",
+   "name": "Salt and black pepper, to taste"
+  },
+  {
+   "qty": 1.5,
+   "unit": "cup",
+   "name": "heavy cream"
+  },
+  {
+   "qty": 8,
+   "unit": "oz",
+   "name": "fine egg noodles",
+   "plural": "fine egg noodles"
+  },
+  {
+   "qty": 3,
+   "unit": "tbsp",
+   "name": "fresh parsley",
+   "plural": "fresh parsley",
+   "note": "plus more for garnish"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Start by melting the butter in a large Dutch oven over medium heat."
+  },
+  {
+   "title": "Add the onion, carrots, and celery and cook for 5–7 minutes, until softened."
+  },
+  {
+   "title": "Add the garlic, thyme, brown butter roasted garlic seasoning and cook until fragrant."
+  },
+  {
+   "title": "Sprinkle in the flour and stir for another minute."
+  },
+  {
+   "title": "Slowly pour in the chicken broth, stirring until smooth. Add the raw chicken breasts, chicken bouillon seasoning, salt and pepper."
+  },
+  {
+   "title": "Bring to a gentle simmer and cook for about 15–20 minutes, or until the chicken reaches an internal temperature of 165°F."
+  },
+  {
+   "title": "Remove the chicken breasts, shred them, and return to the pot."
+  },
+  {
+   "title": "Add the egg noodles and cook according to the package directions until tender."
+  },
+  {
+   "title": "Stir in the heavy cream and simmer gently for another 5–10 minutes. Taste and adjust the seasoning, then finish with fresh parsley."
+  },
+  {
+   "title": "Serve warm with crusty bread for the coziest fall dinner!"
+  }
+ ],
+ "notes": [
+  "Enjoy!"
+ ],
+ "category": "Soups",
+ "credit": "Credit:",
+ "sourceLabel": "Home with Hart (Facebook Reel)",
+ "sourceShort": "Home with Hart (Facebook Reel)",
+ "sourceUrl": "https://www.facebook.com/reel/1110287585153950/",
+ "methodHeading": "Directions"
+}
