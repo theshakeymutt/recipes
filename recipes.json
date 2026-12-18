@@ -2274,5 +2274,93 @@
   "credit": "Credit:",
   "sourceLabel": "The Shakey Mutt original",
   "sourceShort": "The Shakey Mutt original"
+ },
+ {
+  "title": "White Chocolate Oreo Fudge",
+  "category": "Other",
+  "submittedBy": "Rebekah Nolan",
+  "baseServings": 20,
+  "yieldLabel": "piece",
+  "yieldLabelPlural": "pieces",
+  "equipment": "8×8-inch baking dish and medium saucepan",
+  "time": "10 min prep · 3 hrs chill",
+  "ingredients": [
+   {
+    "qty": 3,
+    "unit": "tbsp",
+    "name": "salted butter"
+   },
+   {
+    "qty": 1,
+    "unit": "",
+    "name": "can sweetened condensed milk",
+    "plural": "cans sweetened condensed milk",
+    "note": "14 oz / 300 mL",
+    "metric": {
+     "qty": 300,
+     "unit": "ml"
+    }
+   },
+   {
+    "qty": 3,
+    "unit": "cup",
+    "name": "white chocolate chips"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "name": "vanilla extract"
+   },
+   {
+    "qty": 24,
+    "unit": "",
+    "name": "Oreo cookie",
+    "plural": "Oreo cookies",
+    "note": "divided: 20 chopped, 4 broken for topping"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Line the pan",
+    "detail": "Line an 8×8-inch baking dish with parchment paper, leaving the edges overhanging for easy removal. Set aside."
+   },
+   {
+    "title": "Chop the Oreos",
+    "detail": "Chop 20 of the Oreo cookies into small chunks (or place them in a sealed plastic bag and crush with a rolling pin)."
+   },
+   {
+    "title": "Melt butter and white chocolate",
+    "detail": "In a medium saucepan over low heat, melt the butter while stirring constantly. Add the white chocolate chips and stir until fully melted and smooth."
+   },
+   {
+    "title": "Add condensed milk",
+    "detail": "Stir in the sweetened condensed milk until smooth and glossy, keeping the heat low to prevent scorching."
+   },
+   {
+    "title": "Stir in vanilla",
+    "detail": "Remove the saucepan from the heat and stir in the vanilla extract until fully incorporated."
+   },
+   {
+    "title": "Fold in Oreos",
+    "detail": "Gently fold in the 20 chopped Oreos until evenly distributed throughout the fudge mixture."
+   },
+   {
+    "title": "Spread and garnish",
+    "detail": "Pour the fudge mixture into the prepared baking dish and spread evenly with a spatula. Sprinkle the remaining 4 broken Oreos over the top and press them gently into the fudge."
+   },
+   {
+    "title": "Chill and slice",
+    "detail": "Refrigerate for at least 1 hour (up to 3 hours) until firm. Use the overhanging parchment paper to lift the fudge out and cut into 20 squares."
+   }
+  ],
+  "notes": [
+   "Keep the heat low and use room-temperature sweetened condensed milk so the white chocolate stays smooth and doesn't seize.",
+   "Store in an airtight container in the fridge for up to 1 week, or freeze wrapped pieces for up to 3 months."
+  ],
+  "credit": "Credit:",
+  "sourceLabel": "Bailey Campbell (Basics With Bails)",
+  "sourceShort": "Basics With Bails",
+  "sourceUrl": "https://basicswithbails.com/course/dessert/easy-oreo-fudge/",
+  "slug": "white-chocolate-oreo-fudge"
  }
 ]
