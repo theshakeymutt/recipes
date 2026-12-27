@@ -18,6 +18,8 @@ def fmt(q):
     w, r = divmod(round(q * 8), 8)
     return (str(w) if w else "") + (" " if w and r else "") + FR[r]
 def line(i):
+    if i.get("amountText"):
+        return i["amountText"], i["name"] + (" (%s)" % i["note"] if i.get("note") else "")
     q, u = i["qty"], i.get("unit", "")
     s = fmt(q) if q is not None else ""
     if u: s += " " + (PL.get(u, u) if q > 1 else u)
@@ -56,8 +58,31 @@ c.drawString(m, y - 2, makes_text(recipe) + ((" \u00b7 " + recipe["equipment"]) 
 c.setStrokeColorRGB(*BR); c.setLineWidth(1.2); c.line(m, y, W - m, y); y -= 14
 c.setFillColorRGB(*BR); c.setFont("Helvetica-Bold", 10); c.drawString(m, y, "INGREDIENTS"); y -= 13
 c.setFillColorRGB(*INK)
+WRITTEN = any(i.get("amountText") for i in recipe["ingredients"])
 for i in recipe["ingredients"]:
     a, n = line(i)
+    if WRITTEN:
+        # written portions can be long ("3 oz by volume (salad bowl filled to the marked fill line)"):
+        # bold portion, then the name, wrapped across the full card width
+        from reportlab.pdfbase.pdfmetrics import stringWidth
+        aw = stringWidth(a, "Helvetica-Bold", 8.6) + 6 if a else 0
+        c.setFillColorRGB(*INK)
+        if aw > (W - 2 * m) * 0.5:
+            # very long portion: wrap it, then the name on the following line(s), indented
+            pl = simpleSplit(a, "Helvetica-Bold", 8.6, W - 2 * m)
+            c.setFont("Helvetica-Bold", 8.6)
+            for j, l in enumerate(pl):
+                c.drawString(m, y - j * 10.4, l)
+            y -= len(pl) * 10.4
+            aw = 10
+        else:
+            c.setFont("Helvetica-Bold", 8.6); c.drawString(m, y, a)
+        parts = simpleSplit(n, "Helvetica", 8.6, W - 2 * m - aw) or [""]
+        c.setFont("Helvetica", 8.6)
+        for j, l in enumerate(parts):
+            c.drawString(m + aw, y - j * 10.4, l)
+        y -= 11.2 + (len(parts) - 1) * 10.4
+        continue
     c.setFont("Helvetica-Bold", 8.6); c.drawString(m, y, a)
     c.setFont("Helvetica", 8.6); c.drawString(m + 1.35 * inch, y, n); y -= 11.2
 y -= 6

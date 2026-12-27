@@ -19,6 +19,8 @@
   }
   function plural(unit, q) { return q > 1 && UNIT_PLURAL[unit] ? UNIT_PLURAL[unit] : unit; }
   function usAmount(ing, f) {
+    // amountText: an exact written portion (e.g. "1 frank (2.29 oz)") shown as-is, never re-rounded
+    if (ing.amountText) return ing.amountText;
     if (ing.qty === null || ing.qty === undefined) return "";
     var q = ing.qty * f, u = ing.unit || "";
     if (u === "tsp" && q >= 3) { q = q / 3; u = "tbsp"; }

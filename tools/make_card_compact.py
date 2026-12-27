@@ -32,6 +32,8 @@ def render(recipe, url, path, k, twocol):
         w, r = divmod(round(q * 8), 8)
         return (str(w) if w else "") + (" " if w and r else "") + FR[r]
     def line(i):
+        if i.get("amountText"):
+            return i["amountText"], i["name"] + (" (%s)" % i["note"] if i.get("note") else "")
         q, u = i["qty"], i.get("unit", "")
         s = fmt(q) if q is not None else ""
         if u: s += " " + (PL.get(u, u) if q > 1 else u)
@@ -70,7 +72,28 @@ def render(recipe, url, path, k, twocol):
     c.setFillColorRGB(*BR); c.setFont("Helvetica-Bold", S(10)); c.drawString(m, y, "INGREDIENTS"); y -= S(13)
     c.setFillColorRGB(*INK)
     ifs = S(8.6)
-    if not twocol:
+    WRITTEN = any(i.get("amountText") for i in recipe["ingredients"])
+    if WRITTEN and not twocol:
+        from reportlab.pdfbase.pdfmetrics import stringWidth
+        for i in recipe["ingredients"]:
+            a, n = line(i)
+            aw = stringWidth(a, "Helvetica-Bold", ifs) + 6 if a else 0
+            c.setFillColorRGB(*INK)
+            if aw > (W - 2 * m) * 0.5:
+                pl = simpleSplit(a, "Helvetica-Bold", ifs, W - 2 * m)
+                c.setFont("Helvetica-Bold", ifs)
+                for j, l in enumerate(pl):
+                    c.drawString(m, y - j * S(10), l)
+                y -= len(pl) * S(10)
+                aw = 10
+            else:
+                c.setFont("Helvetica-Bold", ifs); c.drawString(m, y, a)
+            parts = simpleSplit(n, "Helvetica", ifs, W - 2 * m - aw) or [""]
+            c.setFont("Helvetica", ifs)
+            for j, l in enumerate(parts):
+                c.drawString(m + aw, y - j * S(10), l)
+            y -= S(11.2) + (len(parts) - 1) * S(10)
+    elif not twocol:
         for i in recipe["ingredients"]:
             a, n = line(i)
             c.setFont("Helvetica-Bold", ifs); c.drawString(m, y, a)
@@ -84,7 +107,19 @@ def render(recipe, url, path, k, twocol):
                 idx = ci * rows + r_
                 if idx >= len(ings): continue
                 a, n = line(ings[idx]); x = m + ci * colw
-                c.setFont("Helvetica-Bold", ifs); c.drawString(x, y, a)
+                c.setFont("Helvetica-Bold", ifs)
+                if WRITTEN:
+                    # written portion on its own bold line(s), name wrapped underneath
+                    pl = simpleSplit(a, "Helvetica-Bold", ifs, colw - 8) if a else []
+                    for j, l in enumerate(pl):
+                        c.drawString(x, y - j * S(10), l)
+                    c.setFont("Helvetica", ifs)
+                    parts = simpleSplit(n, "Helvetica", ifs, colw - 16) or [""]
+                    for j, l in enumerate(parts):
+                        c.drawString(x + 8, y - (j + len(pl)) * S(10), l)
+                    extra = max(extra, len(parts) + len(pl))
+                    continue
+                c.drawString(x, y, a)
                 c.setFont("Helvetica", ifs)
                 parts = simpleSplit(n, "Helvetica", ifs, colw - aw - 8)
                 extra = max(extra, len(parts))
