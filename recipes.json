@@ -401,13 +401,15 @@
     "qty": null,
     "unit": "",
     "name": "Sharp white cheddar cheese, freshly grated (not pre-shredded)",
-    "amountText": "32 oz"
+    "amountText": "32 oz",
+    "note": "Handwritten on the card: 4 cups"
    },
    {
     "qty": null,
     "unit": "",
     "name": "Cream cheese, softened",
-    "amountText": "16 oz"
+    "amountText": "16 oz",
+    "note": "Handwritten on the card: 2 blocks"
    },
    {
     "qty": null,
@@ -420,12 +422,6 @@
     "unit": "",
     "name": "Pimentos, drained & finely diced",
     "amountText": "16 oz jar"
-   },
-   {
-    "qty": null,
-    "unit": "",
-    "name": "Green onions, finely chopped",
-    "amountText": "½ cup"
    },
    {
     "qty": null,
@@ -457,7 +453,7 @@
     "title": "In a large bowl (or stand mixer), mash softened cream cheese until smooth."
    },
    {
-    "title": "Fold in grated cheddar, mayo, pimentos, green onions, garlic powder, Worcestershire, black pepper, and salt. Mix until creamy but still chunky."
+    "title": "Fold in grated cheddar, mayo, pimentos, garlic powder, Worcestershire, black pepper, and salt. Mix until creamy but still chunky."
    },
    {
     "title": "Taste — add more cracked black pepper for that signature pepper-forward bite."
@@ -471,10 +467,194 @@
    "Yield: 12 cups",
    "Prep time: 15 min",
    "Chill: 1 hr+ (overnight best)",
+   "Green onions are crossed out on Rebekah's binder card (Dec 27, 2026) and are not used.",
    "Used in: Busted Mutt, The Shattered & Busted.",
    "Busted Mutt and The Shattered & Busted each get 1.5 oz (1 × 1.5 oz spoon)."
   ],
   "slug": "pimento-cheese"
+ },
+ {
+  "title": "Cole Slaw",
+  "category": "House-Made Batches",
+  "baseServings": 1,
+  "yieldLabel": "batch",
+  "methodHeading": "Method",
+  "ingredients": [
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Shredded cabbage",
+    "amountText": "1 big bag (5 lb)",
+    "note": "Card says \"Big Bag of Shredded Cabbage\"; the Sysco shredded cabbage bag is 5 lb"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Mayo",
+    "amountText": "4½ cups"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Celery salt",
+    "amountText": "2½ Tbsp"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Apple cider vinegar",
+    "amountText": "4 oz (½ cup)"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Honey",
+    "amountText": "4–5 Tbsp"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Pepper",
+    "amountText": "1 Tbsp"
+   }
+  ],
+  "steps": [
+   {
+    "title": "See ingredients."
+   }
+  ],
+  "notesHeading": "Notes",
+  "notes": [
+   "From Rebekah's recipe binder, Dec 27, 2026. The card lists ingredients only; no method is written.",
+   "Used in: Cole Slaw, Cole Slaw - Pint."
+  ],
+  "slug": "cole-slaw"
+ },
+ {
+  "title": "Buffalo Chicken Sauce",
+  "category": "House-Made Batches",
+  "baseServings": 1,
+  "yieldLabel": "batch",
+  "methodHeading": "Method",
+  "ingredients": [
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Cream cheese",
+    "amountText": "2 cups"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Blue cheese",
+    "amountText": "1 cup"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Hot sauce",
+    "amountText": "1 cup"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Black pepper",
+    "amountText": "½ tsp"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Ranch seasoning",
+    "amountText": "1 tsp"
+   }
+  ],
+  "steps": [
+   {
+    "title": "See ingredients."
+   }
+  ],
+  "notesHeading": "Notes",
+  "notes": [
+   "From Rebekah's recipe binder, Dec 27, 2026. The card lists ingredients only; no method is written.",
+   "This sauce has no chicken. It is not the Buffalo Chicken Dip, the Frank's RedHot bottle recipe (chicken, cream cheese, Frank's RedHot, ranch dressing, and shredded cheddar/blue cheese) used on Blazin' Buffalo and Kickin' Chicken Mac."
+  ],
+  "slug": "buffalo-chicken-sauce"
+ },
+ {
+  "title": "Waffle Cone",
+  "category": "House-Made Batches",
+  "baseServings": 1,
+  "yieldLabel": "batch",
+  "methodHeading": "Method",
+  "ingredients": [
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Large egg whites",
+    "amountText": "8"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Heavy cream",
+    "amountText": "1 cup"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Sugar",
+    "amountText": "2 cups"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Vanilla",
+    "amountText": "4 tsp"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Salt",
+    "amountText": "1 tsp"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Almond extract",
+    "amountText": "2 tsp",
+    "note": "Card says \"2 tsp of almond\""
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Melted butter",
+    "amountText": "24 Tbsp (1½ cups / 3 sticks)"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Flour",
+    "amountText": "2⅔ cups"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Cinnamon",
+    "amountText": "2 tsp",
+    "note": "Handwritten addition on the card"
+   }
+  ],
+  "steps": [
+   {
+    "title": "See ingredients."
+   }
+  ],
+  "notesHeading": "Notes",
+  "notes": [
+   "From Rebekah's recipe binder, Dec 27, 2026. The card lists ingredients only; no method or bake time is written.",
+   "Discontinued optional note: the card says \"If making coco just add 8 tbs of coco.\" Chocolate waffle cones were discontinued Dec 27, 2026, so cocoa is not part of the current recipe."
+  ],
+  "slug": "waffle-cone"
  },
  {
   "title": "Mediterranean Chicken",
@@ -3071,5 +3251,42 @@
    "Used in (once approved): Beer Cheese & Pretzels, Extra Beer Cheese Dip, Brewski Banger, The Wobblin' Wilbur, hot dog add-on Beer Cheese."
   ],
   "slug": "steamer-stable-beer-cheese-dip-test-batch-scratch"
+ },
+ {
+  "title": "Ranch Dressing",
+  "category": "Salad Dressings",
+  "baseServings": 1,
+  "yieldLabel": "batch",
+  "methodHeading": "Method",
+  "ingredients": [
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Ranch seasoning",
+    "amountText": "1 cup"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Milk",
+    "amountText": "4 cups"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Mayo",
+    "amountText": "½ gallon (8 cups)"
+   }
+  ],
+  "steps": [
+   {
+    "title": "See ingredients."
+   }
+  ],
+  "notesHeading": "Notes",
+  "notes": [
+   "From Rebekah's recipe binder, Dec 27, 2026. The card lists ingredients only; no method is written."
+  ],
+  "slug": "ranch-dressing"
  }
 ]
