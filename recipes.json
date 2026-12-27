@@ -657,6 +657,56 @@
   "slug": "waffle-cone"
  },
  {
+  "title": "Hot Chocolate Concentrate",
+  "category": "House-Made Batches",
+  "baseServings": 1,
+  "yieldLabel": "batch",
+  "methodHeading": "Method",
+  "ingredients": [
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Water",
+    "amountText": "6 cup-ish",
+    "note": "Screenshot says \"the 6 cup-ish water\""
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Condensed milk",
+    "amountText": "1 can",
+    "note": "Asked as \"is it 1 can condensed milk?\" and confirmed by the reply \"All that and 3 cup Swiss mix.\" Can size is not stated."
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Chocolate morsels",
+    "amountText": "half a bag",
+    "note": "Asked as \"half a bag of chocolate morsels?\" and confirmed by the same reply. Bag size is not stated."
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Swiss mix",
+    "amountText": "3 cup",
+    "note": "Reply says \"3 cup Swiss mix\""
+   }
+  ],
+  "steps": [
+   {
+    "title": "See ingredients."
+   }
+  ],
+  "notesHeading": "Notes",
+  "notes": [
+   "From Kinley Gordon's email, Dec 27, 2026. The email form was blank; these amounts come from the attached screenshot of a text conversation.",
+   "Water is written \"6 cup-ish.\" The condensed milk and chocolate morsel amounts were asked as questions, and the reply \"All that and 3 cup Swiss mix\" confirms them and adds the Swiss mix.",
+   "Can size for the condensed milk and bag size for the chocolate morsels are not stated.",
+   "No yield, servings, or steps were included."
+  ],
+  "slug": "hot-chocolate-concentrate"
+ },
+ {
   "title": "Mediterranean Chicken",
   "category": "House-Made Batches",
   "baseServings": 1,
