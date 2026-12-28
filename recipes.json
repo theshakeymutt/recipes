@@ -3338,5 +3338,74 @@
    "From Rebekah's recipe binder, Dec 27, 2026. The card lists ingredients only; no method is written."
   ],
   "slug": "ranch-dressing"
+ },
+ {
+  "title": "Wet Walnuts",
+  "category": "House-Made Batches",
+  "submittedBy": "Rebekah Nolan",
+  "baseServings": 1,
+  "yieldLabel": "batch",
+  "methodHeading": "Method",
+  "ingredients": [
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Chopped walnuts",
+    "amountText": "1 cup"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Heavy cream or milk",
+    "amountText": "1/4 cup"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Unsalted butter",
+    "amountText": "1/4 cup"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Brown sugar (packed)",
+    "amountText": "1/2 cup"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Maple syrup",
+    "amountText": "1/4 cup"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Corn syrup",
+    "amountText": "1/4 cup",
+    "note": "Sheet says \"1/4corn syrup\""
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Vanilla extract",
+    "amountText": "1 tsp"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Salt",
+    "amountText": "Pinch"
+   }
+  ],
+  "steps": [
+   {
+    "title": "See ingredients."
+   }
+  ],
+  "notesHeading": "Notes",
+  "notes": [
+   "From Rebekah Nolan's email, Dec 28, 2026. The sheet lists ingredients only; no method, yield, or prep time is written."
+  ],
+  "slug": "wet-walnuts"
  }
 ]
