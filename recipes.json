@@ -3407,5 +3407,55 @@
    "From Rebekah Nolan's email, Dec 28, 2026. The sheet lists ingredients only; no method, yield, or prep time is written."
   ],
   "slug": "wet-walnuts"
+ },
+ {
+  "title": "Pickled Onions",
+  "category": "House-Made Batches",
+  "submittedBy": "Rebekah Nolan",
+  "baseServings": 1,
+  "yieldLabel": "batch",
+  "methodHeading": "Method",
+  "ingredients": [
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Red onion, sliced",
+    "amountText": "1"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Apple cider vinegar",
+    "amountText": "1/2 cup"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Sugar",
+    "amountText": "1 Tbsp"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Salt",
+    "amountText": "1 1/2 tsp"
+   },
+   {
+    "qty": null,
+    "unit": "",
+    "name": "Water",
+    "amountText": "1/2 cup"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Microwave liquid, then add onion."
+   }
+  ],
+  "notesHeading": "Notes",
+  "notes": [
+   "From Rebekah Nolan's recipe binder photo, Dec 28, 2026."
+  ],
+  "slug": "pickled-onions"
  }
 ]
